@@ -21,7 +21,7 @@ https://raw.githubusercontent.com/Alexan2024/minecraft-modpack-winter26/main/pac
 1. Установите [Prism Launcher](https://prismlauncher.org/download/) и войдите в свой аккаунт Microsoft.
 2. **Добавить экземпляр** → Minecraft **1.20.1**, загрузчик **Forge 47.4.10** → OK.
 3. Скачайте [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar).
-4. ПКМ по экземпляру → **Папка** (Folder). Откройте папку `minecraft` (или `.minecraft`) и положите туда `packwiz-installer-bootstrap.jar`.
+4. ПКМ по экземпляру → **Папка** (Folder). Откроется папка `minecraft` (или `.minecraft`), в ней лежат папки `mods`, `config`, `saves`. Положите `packwiz-installer-bootstrap.jar` **прямо сюда, рядом с папкой `mods`, а не внутрь неё**. Пример пути на Windows: `...\PrismLauncher\instances\Winter 26\minecraft\packwiz-installer-bootstrap.jar`. Если положить файл в `mods`, при запуске будет ошибка «Unable to access jarfile».
 5. ПКМ по экземпляру → **Изменить** → **Настройки** → **Пользовательские команды** (Custom commands) → включите галочку и в поле **Команда перед запуском** (Pre-launch command) вставьте:
 
    ```
