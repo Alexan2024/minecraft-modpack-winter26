@@ -4156,11 +4156,6 @@ hash = "87d5524d15d21863dd4649729158d49ef4455a0031f3c0da8337bc9c8e52a444"
 metafile = true
 
 [[files]]
-file = "mods/dynamic-trees-aether.pw.toml"
-hash = "05ee6eaee10ec2543bf849b7b9ca33b358e016b281b9b0665d2724513fad0c16"
-metafile = true
-
-[[files]]
 file = "mods/dynamic-trees-bwg.pw.toml"
 hash = "9c9d3c7d84db036a4e45d6249f8212a78618d5ea8a3d33ccc87b51cba1237dec"
 metafile = true
