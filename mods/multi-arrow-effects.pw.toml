@@ -1,13 +1,13 @@
-name = "Multi Arrow Effects [Multiple Effects on One Arrow]"
-filename = "MultiArrowEffects-Forge-1.20.1-2.0.0.jar"
+name = "Multi Arrow Effects"
+filename = "MultiArrowEffects-Forge-1.20.1-1.0.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "d4cfc195a8ab07bf7adfb624c38e1938c494a4ba"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/c14KjoLG/versions/YqE2XE95/MultiArrowEffects-Forge-1.20.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "894e4bcd47bceff0ce0366c7dd3317d6e6c64e57db2e45424109bdeaa42ff2ea8d81ce9eaa29c4da25d44a435fe104dc7c6adc69955a8fc6be2c772c0ff227b4"
 
 [update]
-[update.curseforge]
-file-id = 9011023
-project-id = 1396590
+[update.modrinth]
+mod-id = "c14KjoLG"
+version = "YqE2XE95"

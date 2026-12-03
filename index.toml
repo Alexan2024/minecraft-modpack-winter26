@@ -3957,8 +3957,8 @@ hash = "cc9cc64c6b73186a55b1b64c20133e6d665788b7c67b1f78dc2d7c1bec1c3e31"
 metafile = true
 
 [[files]]
-file = "mods/christmas-delight.pw.toml"
-hash = "7831e8016ede33af4d32170cf58a558442c835ada7f6662d13bad18833fe674d"
+file = "mods/christmas-delight-farmers-delight-addon.pw.toml"
+hash = "9267a05025c0a9d4f8c3a556ea0151dfe6d117f666ab7c84f7c7e3dbb09aca07"
 metafile = true
 
 [[files]]
@@ -3968,7 +3968,7 @@ metafile = true
 
 [[files]]
 file = "mods/christmas-music-discs.pw.toml"
-hash = "a29a35a36c4d00747377175996a9ddd0be397f57c9ef727cde30325d2d6712fc"
+hash = "e4a94b5988f900795dfd87e35d68c5c1219b3e8a76518006e61ca8d68ddb57c2"
 metafile = true
 
 [[files]]
@@ -4114,11 +4114,6 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "9eefd607e0d54ec444e798ccdeede1a09a3939440bd1e11c11b84c07a5134be2"
-metafile = true
-
-[[files]]
-file = "mods/custom-nether-portals.pw.toml"
-hash = "d427701b0691635db3edddac8df5c2a56e24da015a125d2817cd81c165b0fb1e"
 metafile = true
 
 [[files]]
@@ -4813,7 +4808,7 @@ metafile = true
 
 [[files]]
 file = "mods/multi-arrow-effects.pw.toml"
-hash = "c940c230216ce19a07cc616fe6846887a4af911b0f3ff393b2ccb13f9e7c8569"
+hash = "ff67b2d5701be9f7c48516209f404bf1ecf56a6da2c3724f3c14ce8effb05825"
 metafile = true
 
 [[files]]
@@ -5189,11 +5184,6 @@ metafile = true
 [[files]]
 file = "mods/the-afterdark.pw.toml"
 hash = "653d11eec3ca7a8afafdeee18ed467babf0e56eff2512e09d8c0c1df43b5ca19"
-metafile = true
-
-[[files]]
-file = "mods/the-orcs.pw.toml"
-hash = "4a1c3f20eb82e1a28daee798ec75383e92de01f05732b27f85c782b3b9fea03e"
 metafile = true
 
 [[files]]

@@ -94,7 +94,7 @@ packwiz list                # список модов
 
 ## Состав пака
 
-- `mods/` — моды. 255 файлов ссылаются на Modrinth, 79 — на CurseForge (на Modrinth их нет).
+- `mods/` — моды. 259 файлов ссылаются на Modrinth, 74 — на CurseForge (на Modrinth их нет).
 - `resourcepacks/`, `shaderpacks/` — текстуры и шейдеры (только клиент).
 - `config/`, `kubejs/`, `journeymap/` — настройки, рецепты, квесты из базового пака.
 
