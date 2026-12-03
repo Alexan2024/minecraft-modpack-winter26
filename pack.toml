@@ -1,12 +1,12 @@
 name = "Winter 26"
 author = "Alex"
-version = "1.4.0"
+version = "1.4.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "dc125979ab568eba97de6720f6170da72f3f766fd37d319dba4b90eca6d085eb"
+hash = "35312134f41ee6304a6df3385a4c4ec8bbb7c4300081621f100e3ef758af8030"
 
 [versions]
 forge = "47.4.10"
