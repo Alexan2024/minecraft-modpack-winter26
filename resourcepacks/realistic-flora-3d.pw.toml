@@ -1,0 +1,13 @@
+name = "Realistic Flora 3D"
+filename = "3D Flora - MC 1.20.1 - 2.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nQEYGBQN/versions/iIGS9KDn/3D%20Flora%20-%20MC%201.20.1%20-%202.0.0.zip"
+hash-format = "sha512"
+hash = "8769caaf3afee90b345b279cf75a4054c2aa8322000a678a8ae35fc2f147b51501b734efb73754362828f6bfbba4347ad34ad99718b192f4a0fff427d7d3f4af"
+
+[update]
+[update.modrinth]
+mod-id = "nQEYGBQN"
+version = "iIGS9KDn"

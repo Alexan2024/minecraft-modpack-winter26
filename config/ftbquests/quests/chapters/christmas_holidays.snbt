@@ -1,0 +1,32 @@
+{
+	autofocus_id: "06784F1FABEFB9E2"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "christmas_holidays"
+	group: ""
+	icon: "mcwholidays:red_decorated_christmas_tree_top"
+	id: "24B7BC1944526D4C"
+	images: [{
+		height: 5.0d
+		image: "kubejs:textures/imagenesnavida/header.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: -0.5d
+		y: 5.5d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		description: ["&rThis new modpack is composed of a lot of &c&lChristmas mods&r, especially for decoration, although there is much more that you will discover as you progress in your game, such as new &c&lChristmas enemies&r, structures, and much more!"]
+		id: "06784F1FABEFB9E2"
+		subtitle: "&f&lEmbark on your &c&lfestive journey&f&l through Christmas mods!&r"
+		tasks: [{
+			id: "350499AA1631E25C"
+			type: "checkmark"
+		}]
+		title: "&6&lQuest: &r&eWelcome to the Christmas Holidays Modpack 🎁🗺"
+		x: -0.5d
+		y: 8.0d
+	}]
+	title: " &l&fWelcome"
+}

@@ -1,0 +1,13 @@
+name = "Realistic Animals"
+filename = "Realistic Animals - 5.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IpILXlDC/versions/70Iq86D9/Realistic%20Animals%20-%205.0.zip"
+hash-format = "sha512"
+hash = "f42109675d0b9bf131760b12853892864655a7f4761cc78ca8d2a25c1cf86a5508336dd8ac257df753850450a8c7c49ae2bfc32d5efbb3ba4f52f3acc64c4163"
+
+[update]
+[update.modrinth]
+mod-id = "IpILXlDC"
+version = "70Iq86D9"

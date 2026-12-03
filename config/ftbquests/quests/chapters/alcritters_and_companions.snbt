@@ -1,0 +1,347 @@
+{
+	autofocus_id: "7E838B391A853436"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alcritters_and_companions"
+	group: ""
+	icon: "moa_decor_holidays:calabaza_creeper_nav_l"
+	id: "7504FAA13536B367"
+	images: [{
+		height: 3.0d
+		image: "kubejs:textures/imagenesnavida/critters.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.5d
+		y: -2.0d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&rWelcome to &a&lCritters and Companions&r, a vanilla-style creature mod designed to fill the Overworld with many new animals! Your journey begins by encountering these new creatures, each with unique behaviors and abilities."
+				""
+				"&f&lOtters&r (spawning in rivers) can open clams to find pearls, which are used to craft enderpearls and pearl necklaces. &f&lFerrets&r (spawning in plains/forests) can be tamed with raw rabbit and will dig for loot every five minutes when fed. &f&lKoi Fish&r (spawning in rivers) grant the player luck when in groups."
+				""
+				"&f&lRed Pandas&r (spawning in jungles) can be tamed with sweet berries and will aggressively attack neutral mobs. The &f&lDumbo Octopus&r (spawning in deep oceans) will give you a bubble helmet if you are drowning."
+				""
+				"Go forth and encounter these new companions and critters!"
+			]
+			id: "7E838B391A853436"
+			rewards: [{
+				id: "5592C96DCE339306"
+				type: "xp"
+				xp: 30
+			}]
+			subtitle: "&f&lDiscover the &a&lCritters and Companions&f&l Mod and meet new animals.&r"
+			tasks: [{
+				id: "16B3D43BD564FD22"
+				type: "checkmark"
+			}]
+			title: "&6&lQuest: &r&eWelcome to Critters and Companions"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rFind and observe an &f&lOtter&r in a river as it opens a &f&lClam&r. The clam can be used to craft high-value items like &a&lEnder Pearls&r and luxurious &a&lPearl Necklaces&r."]
+			icon: "crittersandcompanions:otter_spawn_egg"
+			id: "574353BFF4F0B7D6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "565324A09EAFF056"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "7F14832875F64EDD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lObserve an &8&lOtter&f&l hunting pearls from clams.&r"
+			tasks: [{
+				id: "012811F2661C4B72"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:otter"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eRiver Pearl Hunter"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rTame a &f&lFerret&r using &f&lRaw Rabbit&r. Once tamed, feed it every 5 minutes so it will dig for random loot and help you aggressively hunt small mobs like chickens and rabbits."]
+			id: "52C0D85418000B09"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1ABB71049940B2AD"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "4D54DE0207EB4654"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lTame a &8&lFerret&f&l and use it as a loot digging companion.&r"
+			tasks: [{
+				icon: "crittersandcompanions:ferret_spawn_egg"
+				id: "5329D2167C398BC6"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:ferret"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eLoot Digging Companion"
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rUse a &f&lBucket&r to collect several &6&lKoi Fish&r from rivers. When a group of these colorful fish are near the player, they passively generate a positive &6&lLuck effect&r."]
+			icon: "crittersandcompanions:koi_fish"
+			id: "1D938A9009A08853"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "40C3360026AEF7EA"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "09E461F381088127"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lStare at a group of &6&lKoi Fish&f&l and gain luck.&r"
+			tasks: [{
+				id: "16872072427AB7BE"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:koi_fish"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eLucky Fin Swarm "
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rLocate a &f&lDumbo Octopus&r in the deep ocean and allow yourself to start drowning. Observe as the nearby octopuses grant you a helpful &b&lBubble Helmet&r effect, saving your life."]
+			icon: "crittersandcompanions:dumbo_octopus_bucket"
+			id: "2E2DC49DBF68BC02"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "10F7A8A031A3FF85"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "688A927EB9FDD2FA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lFind a &9&lDumbo Octopus&f&l and receive a &b&lBubble Helmet&f&l.&r"
+			tasks: [{
+				id: "7B67BD764559E37D"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:dumbo_octopus"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eDeep Sea Guardian"
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rFind a &f&lSea Bunny&r in the ocean, and use a &f&lGlass Bottle&r to collect its unique &a&lSea Bunny Slime&r, which is essential for crafting bouncy &a&lSea Bunny Slime Blocks&r."]
+			id: "7DEFDEA27955EB66"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5BB8003BB1C12347"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "68740C6D256E3904"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCollect &a&lSea Bunny Slime&f&l from the ocean.&r"
+			tasks: [{
+				icon: "crittersandcompanions:sea_bunny_bucket"
+				id: "56CBFF3B6D9EFA35"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:sea_bunny"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eSlime Block Harvest"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rTame a &f&lDragonfly&r using &f&lSpider Eyes&r. Once tamed, craft and equip &f&lDragonfly Armour&r to your companion to significantly boost its health, ensuring better protection."]
+			id: "1A1BFE710F8E6FD3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3A5D737FF0ED3A72"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "4E344AC13E4CE067"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lTame a &1&lDragonfly&f&l and equip it with Armour.&r"
+			tasks: [{
+				icon: "crittersandcompanions:dragonfly_wing"
+				id: "12667E0C7E5C621B"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:dragonfly"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eArmored Sky Protector"
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rLocate a &a&lLeaf Insect&r camouflaged in the forest and play a &6&lMusic Disc&r nearby. Witness the insect's unique behavior as it reacts to the rhythm by performing a charming dance."]
+			id: "566DA71376233674"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "548785A3F2286FF0"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "3615DEE18C2DA5A7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lObserve a &a&lLeaf Insect&f&l dancing to &6&lMusic&f&l.&r"
+			tasks: [{
+				icon: "biomeswevegone:leaf_pile"
+				id: "6BF2C281C7703944"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:leaf_insect"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eForest Rhythm Dancer"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rTame a &c&lRed Panda&r with &d&lSweet Berries&r. Once tamed, keep it nearby, as its presence actively scares away most aggressive neutral mobs, providing jungle safety."]
+			id: "4B46BC04E99A0F2A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "07D7D3BB67A35533"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "6950222E2E5089BC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lTame a &c&lRed Panda&f&l and let it scare away mobs.&r"
+			tasks: [{
+				icon: "crittersandcompanions:red_panda_spawn_egg"
+				id: "7AE6BA3CCD911235"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:red_panda"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eNeutral Mob Repellant"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rTravel to a snowy biome and use &f&lcommon Seeds&r to successfully tame the tiny, fluffy &f&lShina Enaga&r. Once tamed, it will follow you on your cold biome adventures."]
+			id: "4D7FAC0025B64230"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2EE258AC2322BF59"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "1195AD9C93B1A30C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lSee a &b&lShina Enaga&f&l and tame it with &d&lSeeds&f&l.&r"
+			tasks: [{
+				icon: "crittersandcompanions:shima_enaga_spawn_egg"
+				id: "51B5BA1D57207C57"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:shima_enaga"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eSnowy Taming Ritual"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E838B391A853436"]
+			description: ["&rTame a &8&lJumping Spider&r with &1&lDragonfly Wings&r. Have it attack &f&lSilverfish&r or collect its dropped &8&lJumping Spider Silk&r (or &8&lSilk Cocoons&r) to craft the high-utility &8&lSilk Grappling Hook&r."]
+			id: "26A55822AA00F573"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4AB0A1F10B7CEA62"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "0171CAEE656C72E0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lSee a &8&lJumping Spider&f&l attack a &f&lSilverfish&f&l.&r"
+			tasks: [{
+				icon: "mcwholidays:spider_wall_deco_1"
+				id: "67575C0A947A6649"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:jumping_spider"
+				type: "observation"
+			}]
+			title: "&6&lQuest: &r&eSilk Harvest and Silverfish Hunter"
+			x: 5.5d
+			y: 0.5d
+		}
+	]
+	title: " &l&fCritters and Companions"
+}

@@ -1,0 +1,13 @@
+name = "Simple Villager Follow"
+filename = "simple_villager_follow-forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TLfqKtxl/versions/uvTyCOuq/simple_villager_follow-forge-1.20.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "59f90bf21d69f29740efa766dfb4cda089c07a27a1037fca2d758ef2cd327d8f10adf604f0ddcaccb5ea2764ccb6f8c77c578b189b367ed22b89a03cc0522722"
+
+[update]
+[update.modrinth]
+mod-id = "TLfqKtxl"
+version = "uvTyCOuq"

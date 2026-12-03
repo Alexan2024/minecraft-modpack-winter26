@@ -1,0 +1,13 @@
+name = "Loading Backgrounds - Christmas"
+filename = "loadingbackgrounds_christmas-1.20.1-1.0.0.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "a6a74aa5e0bc1a5c9be880839da9803d2d03d9b9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7239914
+project-id = 1386940

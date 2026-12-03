@@ -1,0 +1,13 @@
+name = "Euphoria Patches"
+filename = "EuphoriaPatcher-1.11.2-r5.10-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4H6sumDB/versions/cO8KIiV8/EuphoriaPatcher-1.11.2-r5.10-forge.jar"
+hash-format = "sha512"
+hash = "5e8b6a4a7bfc07ae28515a841bfe536cce0facc16b3d4a3c7b86d36b681bd1ee83d1a379b66db9a1af3d64425e1a8bb033293f828eda69f7116120c114d24836"
+
+[update]
+[update.modrinth]
+mod-id = "4H6sumDB"
+version = "cO8KIiV8"

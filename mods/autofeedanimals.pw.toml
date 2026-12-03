@@ -1,0 +1,13 @@
+name = "Auto Feed Animals"
+filename = "AutoFeedAnimals-Forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qQAETE6z/versions/ynQgtcSS/AutoFeedAnimals-Forge-1.20.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "23dc35b9dbe9063fd8f4616d3d6fcc06c48f8e90c26a7a87c1a8c9d214bfe10039de957688af13ebb1f1107ecdfaf7b7c90b67a3b9fd83abc0b794edeaaea255"
+
+[update]
+[update.modrinth]
+mod-id = "qQAETE6z"
+version = "ynQgtcSS"

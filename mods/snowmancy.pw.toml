@@ -1,0 +1,13 @@
+name = "Snowmancy"
+filename = "snowmancy-1.20-1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sf0cGh0X/versions/TSkm7kPO/snowmancy-1.20-1.1.jar"
+hash-format = "sha512"
+hash = "a83341a1ca4602b44d1ee9942d4c0aeaff845ef90ad24b4701de604d58d3c77bf24c8732f0c4034abc40300143ea35453a4a63fc5e4bb758e414bb2818322441"
+
+[update]
+[update.modrinth]
+mod-id = "sf0cGh0X"
+version = "TSkm7kPO"

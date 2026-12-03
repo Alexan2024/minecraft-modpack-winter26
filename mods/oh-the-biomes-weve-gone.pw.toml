@@ -1,0 +1,13 @@
+name = "Oh The Biomes We've Gone"
+filename = "Oh-The-Biomes-Weve-Gone-Forge-1.8.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NTi7d3Xc/versions/XVIwgA4K/Oh-The-Biomes-Weve-Gone-Forge-1.8.3.jar"
+hash-format = "sha512"
+hash = "975e6e170138afb8058de8ccc4d237dc3922779a0d5d26d849da8d6470eff0c7903ef67373eeae631c15dee4acbcf69c49ebeb52291be6c4de710df61419a5ce"
+
+[update]
+[update.modrinth]
+mod-id = "NTi7d3Xc"
+version = "XVIwgA4K"

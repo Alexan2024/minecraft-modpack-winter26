@@ -1,0 +1,13 @@
+name = "Danger Close"
+filename = "danger_close-merged-1.20.1-3.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VtVhdIEA/versions/XVeLvuMQ/danger_close-merged-1.20.1-3.3.0.jar"
+hash-format = "sha512"
+hash = "e17737f667a7fdc984eb19e215c7a8bef58fae41584544b2026859862d551ee8c59d39e42c923379c5c5fc92dd867acad28366f8181223a75e90ab7de8dc68ff"
+
+[update]
+[update.modrinth]
+mod-id = "VtVhdIEA"
+version = "XVeLvuMQ"

@@ -1,0 +1,13 @@
+name = "Mob Drops Recipes [Overworld]"
+filename = "mobdropsrecipes_overworld-merged-1.20.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LYhFZWpP/versions/q8VCctnr/mobdropsrecipes_overworld-merged-1.20.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "546cc3b2023dd44e47fadf7426d411fa9b55ccffc074c67b78c2843fd266f30fe7265a19a7d5f80e895dc97244151274e85df7a4bf46d559b9301353561d8b53"
+
+[update]
+[update.modrinth]
+mod-id = "LYhFZWpP"
+version = "q8VCctnr"

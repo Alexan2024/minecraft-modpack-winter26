@@ -1,0 +1,12 @@
+[
+  {
+    "identifier": "modpack_introduction",
+    "schedule": "on_first_join",
+    "type": "chat",
+    "repeats": false,
+    "pack_intro": true,
+    "text": "§2Thanks for downloading Christmas Holidays!§f
+§aShaders are enabled by default. Press §eK §ato disable them if you experience performance issues.§f
+§cThis message won't appear again.§f"
+  }
+]

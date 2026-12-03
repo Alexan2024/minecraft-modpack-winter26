@@ -1,0 +1,13 @@
+name = "Realistic Mobs"
+filename = "Realistic Mobs - 7.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2UUuOFSy/versions/bPcwg4B0/Realistic%20Mobs%20-%207.0.zip"
+hash-format = "sha512"
+hash = "0be5ed568af6e797d18c63d1f99491e3fc6640a2baa0533401b0701db020f54781efa06054ec8d7d87e2f4afe31de9492532651b167d9dab820eb49924757993"
+
+[update]
+[update.modrinth]
+mod-id = "2UUuOFSy"
+version = "bPcwg4B0"

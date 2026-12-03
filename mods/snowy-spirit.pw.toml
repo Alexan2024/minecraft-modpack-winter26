@@ -1,0 +1,13 @@
+name = "Snowy Spirit"
+filename = "snowyspirit-1.20-3.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UiFDlI7w/versions/qVcfvRob/snowyspirit-1.20-3.0.12.jar"
+hash-format = "sha512"
+hash = "9bb3687aedbfc37e444c3269c6461db0e0fdf89666250eae741789381f353f7e1036c9e11f77ee2904fa48bd632a1db2be20574107d94b245e093b5e9330d71a"
+
+[update]
+[update.modrinth]
+mod-id = "UiFDlI7w"
+version = "qVcfvRob"

@@ -1,0 +1,13 @@
+name = "Overclocked Watches"
+filename = "overclocked_watches-merged-1.20.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Uk12PwL9/versions/2MKQLD7P/overclocked_watches-merged-1.20.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "c8f9c00a43341ce71f11d5bf2a3f3412a04c799929eba6975aae31a7d4620868cbdc34ee2a519eb36ad45633e9608cd0fe4810d8ffd8c751fc7e5dd151bf8489"
+
+[update]
+[update.modrinth]
+mod-id = "Uk12PwL9"
+version = "2MKQLD7P"

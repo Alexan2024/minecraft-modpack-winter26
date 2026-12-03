@@ -1,0 +1,13 @@
+name = "Snowy Tents"
+filename = "snowy_tents-1.0.0 forge 1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dxqKAraL/versions/f9ixYXaj/snowy_tents-1.0.0%20forge%201.20.1.jar"
+hash-format = "sha512"
+hash = "82e90ade95a835d7f3a0b274a28573d0aa076c082410eaedfa7de2307ca43219dc96151796d57aa26703fe423d4de1e44a0674f79fae2d9a1eeb53af0b2e81b7"
+
+[update]
+[update.modrinth]
+mod-id = "dxqKAraL"
+version = "f9ixYXaj"

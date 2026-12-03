@@ -1,0 +1,5 @@
+#Whether to display the current and top speed while riding a Happy Ghast.
+debug = false
+#Whether to display the boost bar.
+display_boost_bar = true
+

@@ -1,0 +1,13 @@
+name = "Christmas Music Discs"
+filename = "christmasmusicdiscs-2.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "521374eedc92d50f64f5dccf4ee013b69d78384a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9577384
+project-id = 1135456

@@ -1,0 +1,13 @@
+name = "Potion Combiner"
+filename = "potion_combiner-Forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gCV2e3CO/versions/taGucIfu/potion_combiner-Forge-1.20.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "bbe85d20385650f105d0a1d78703e5f23d80661e40acc75da96829342a8d5347635aa5a3dc2168d6024b22f703c451a3b5147d1557df976bdc4e164b322c5489"
+
+[update]
+[update.modrinth]
+mod-id = "gCV2e3CO"
+version = "taGucIfu"

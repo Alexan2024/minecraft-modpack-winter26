@@ -1,0 +1,13 @@
+name = "Adorable Eggs"
+filename = "adorable_eggs-Forge-1.20.1-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v1NZJevY/versions/ZrBTDpFQ/adorable_eggs-Forge-1.20.1-1.0.3.jar"
+hash-format = "sha512"
+hash = "f8efe016778188298036865cbb9c49c2bce0f36259df22e3b44a3ca215e26fdacee050e64f952594c9fb77d301da4979ca814c6222510048136c8d0618d7fd37"
+
+[update]
+[update.modrinth]
+mod-id = "v1NZJevY"
+version = "ZrBTDpFQ"

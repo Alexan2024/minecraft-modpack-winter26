@@ -1,0 +1,259 @@
+{
+	autofocus_id: "0EECAB3DB365D89A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alchristmas_music_discs"
+	group: ""
+	icon: "christmasmusicdiscs:empty_music_disk"
+	id: "364BCC87461819A3"
+	images: [{
+		height: 3.0d
+		image: "kubejs:textures/imagenesnavida/musicdisc.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.0d
+		y: -1.5d
+	}]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&fWant to bring some holiday cheer to your Minecraft world? This mod adds a stack of new music discs, each one playing a classic Christmas tune."
+				""
+				"&fYour quest is to find one of these mysterious discs, often hidden in a snowy chest. Imagine finding one, popping it into a &f&lJukebox&r&f, and hearing the familiar melody of a holiday classic. It's the perfect way to add some festive fun to your Minecraft adventures."
+			]
+			id: "0EECAB3DB365D89A"
+			rewards: [{
+				id: "33DD46D83E981B8C"
+				type: "xp"
+				xp: 30
+			}]
+			subtitle: "&f&lDiscover the &6&lChristmas Music Discs&r&f&l Mod and find your first festive tune."
+			tasks: [{
+				id: "58DEF6061EEDB3F4"
+				type: "checkmark"
+			}]
+			title: "&6&lQuest: &r&eWelcome to Christmas Music Discs"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fA decorative bell that emits the iconic four note chime. This complex device requires rare materials found in ancient ruins."]
+			id: "2F7E1A05EC177F48"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0E82BC52B547FFA5"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "0D5F215A2F824FAF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &6&lCarol of the Bells&r&f&l music disc."
+			tasks: [{
+				id: "29C79803C693DE7E"
+				item: "christmasmusicdiscs:carol_of_the_bells"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eCarol of the Bells"
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fInfuse the &9&lGrand Celebration Totem&r&f to activate the &6&lProsperity&r&f buff, increasing server wide loot drop rates and experience gain."]
+			id: "034D84028D16CBE5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0FD1A30DC70834C0"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "5AE21D43EB905887"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &6&lFeliz Navidad&r&f&l music disc."
+			tasks: [{
+				id: "7731CEDCAF7BC4E4"
+				item: "christmasmusicdiscs:feliz_navidad"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eFeliz Navidad"
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fBake the &c&lComforting Festive Pie&r&f, a special food item that grants the &c&lWarmth of Home&r&f buff, boosting cold resistance."]
+			id: "0AF791731FAC5F7D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "291A0119E42B590F"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "22CF2C17D5D31F89"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &6&lHave Yourself a Merry Little Christmas&r&f&l music disc."
+			tasks: [{
+				id: "42DAEC7DD84787E1"
+				item: "christmasmusicdiscs:have_yourself_a_merry_christmas"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eHave Yourself a Merry Little Christmas"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fConstruct the &6&lBeacon of Worship&r&f to prevent hostile mob spawns and draw friendly &a&lNPCs&r&f to your base."]
+			id: "145134551480E2F3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A132D1D683E8ACF"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "7BAFAFA5968B416C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &6&lO Come, All Ye Faithful&r&f&l music disc."
+			tasks: [{
+				id: "1C1D1A8A96FE6078"
+				item: "christmasmusicdiscs:oh_come_all_ye_faithful"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eO Come, All Ye Faithful"
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fSafely deliver a &6&lHeartfelt Letter&r&f across the dangerous mountain range to the &b&lFrozen Citadel&r&f."]
+			id: "28FCD1C3A3137E2A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6F6ACB41BE973915"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "28E8516F1322EFBD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &6&lI'll Be Home for Christmas&r&f&l music disc."
+			tasks: [{
+				id: "1E15E9E69C202F29"
+				item: "christmasmusicdiscs:ill_be_home_for_christmas"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eI'll Be Home for Christmas"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fGather the supplies for the community banquet, including the legendary &c&lPudding of Good Tidings&r&f, for superior reputation."]
+			id: "0E5AF403F3B25440"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "535472520A3DE9D4"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "6F1D8A01C4D04FE1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &6&lWe Wish You a Merry Christmas&r&f&l music disc."
+			tasks: [{
+				id: "616D50A7BE598B09"
+				item: "christmasmusicdiscs:we_wish_you_a_merry_christmas"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eWe Wish You a Merry Christmas"
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fTravel to the frigid &b&lNorthern Glacier&r&f to collect &f&lCrystallized Snowflakes&r&f and imbue them into a &6&lLetter of Aspiration&r&f, granting the bearer eternal hope and cold resistance."]
+			id: "0762FF1C4C17391A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "69DE4D04A14B1455"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "702E0B19DA625116"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &e&lWhite Christmas&r&f&l music disc."
+			tasks: [{
+				id: "56ADD6509149B9D8"
+				item: "christmasmusicdiscs:white_christmas"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eWhite Christmas"
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0EECAB3DB365D89A"]
+			description: ["&fDiscover the secret recipe for the &c&lJolly Elixir&r&f, a powerful potion that grants temporary invulnerability and max happiness. Requires &e&lSparkling Berries&r&f and a &6&lJoyful Essence&r&f."]
+			id: "68C7FF2735D9FC30"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "485CFFD8C3B28577"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+				{
+					id: "054697CD78FCBF6D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "&f&lCraft &a&lA Holly Jolly Christmas&r&f&l music disc."
+			tasks: [{
+				id: "513ED951CAF5491B"
+				item: "christmasmusicdiscs:have_a_holly_jolly_christmas"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eA Holly Jolly Christmas"
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+	title: " &l&fChristmas Music Discs"
+}

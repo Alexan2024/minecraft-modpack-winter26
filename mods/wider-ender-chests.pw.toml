@@ -1,0 +1,13 @@
+name = "Wider Ender Chests"
+filename = "wider_ender_chests-forge-1.20.1-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EDVt0J2I/versions/D91QPP3a/wider_ender_chests-forge-1.20.1-1.0.4.jar"
+hash-format = "sha512"
+hash = "1c8f55cad34076b3836c66605eb634b64b9b96eb5b6fde588460a2081e8e1d72b142604c7f83c2a7e9868125cd2400ce71a799d88c3dd1c98002bf02af6a47dd"
+
+[update]
+[update.modrinth]
+mod-id = "EDVt0J2I"
+version = "D91QPP3a"

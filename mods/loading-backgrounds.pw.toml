@@ -1,0 +1,13 @@
+name = "Loading Backgrounds"
+filename = "loadingbackgrounds-2.0.0-forge-1.20.X.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dH40biZd/versions/7RXvBR6t/loadingbackgrounds-2.0.0-forge-1.20.X.jar"
+hash-format = "sha512"
+hash = "de5962352a5e657b5a1c6f898abe4f6162bc8fb84977db6a110062660126274674cd48b13d81fdee220be56d6c20175aa1a1841dab51a285ae6a9d3fd5895b20"
+
+[update]
+[update.modrinth]
+mod-id = "dH40biZd"
+version = "7RXvBR6t"

@@ -1,0 +1,13 @@
+name = "Mob Drops Recipes [End]"
+filename = "mobdropsrecipes_end-merged-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rT4FBoKu/versions/9LJn8C4M/mobdropsrecipes_end-merged-1.20.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "25dc23d675954a882bc88152a65d5a30dd07c169875e55fcebe6864e33a8e590e33783d932b6c6d382aa95292212a0c4a8fc0e9685e16e50bf24c78ecebfad52"
+
+[update]
+[update.modrinth]
+mod-id = "rT4FBoKu"
+version = "9LJn8C4M"

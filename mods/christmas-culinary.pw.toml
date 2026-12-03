@@ -1,0 +1,13 @@
+name = "Christmas Culinary & Decorations"
+filename = "christmas_culinary_decorations-2.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AdAOCmSK/versions/1RNwTBIl/christmas_culinary_decorations-2.0.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "8d09c475ee7ae7111afe27c17c550fe64cc839177726c4cda3bbf83bc770393b9dc1a6c06ea035abed9d0080557dfbc7ba4ba0f4b2826da1626acc8b1cd7926f"
+
+[update]
+[update.modrinth]
+mod-id = "AdAOCmSK"
+version = "1RNwTBIl"

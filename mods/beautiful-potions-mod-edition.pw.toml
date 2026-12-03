@@ -1,0 +1,13 @@
+name = "Beautiful Potions [MOD EDITION]"
+filename = "BTP-Forge-1.20.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H3a6cFKr/versions/3kxGAX6C/BTP-Forge-1.20.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "5ce405907cd48791ac1e325923a17b26bc9b19b5c6c63f4cd7ca513f21f60ab68a8d0b1c47b4955f0ac08c0f2ebaeafec23f8f9fe75f97560942c853232709cf"
+
+[update]
+[update.modrinth]
+mod-id = "H3a6cFKr"
+version = "3kxGAX6C"

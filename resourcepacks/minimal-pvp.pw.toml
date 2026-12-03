@@ -1,0 +1,13 @@
+name = "Minimal PVP"
+filename = "Minimal PVP - MC 1.20.1 - 1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/P7rwpucM/versions/AlnU0cIY/Minimal%20PVP%20-%20MC%201.20.1%20-%201.0.0.zip"
+hash-format = "sha512"
+hash = "5a34e026491b71ed259f9d4b8efc5b7058adf27676d2dbdf1a32182e42a05eaa5466da614d3e67842a6af1fe72a534fd771e4de12a0f0e8110d8fcec9d713d43"
+
+[update]
+[update.modrinth]
+mod-id = "P7rwpucM"
+version = "AlnU0cIY"

@@ -1,0 +1,13 @@
+name = "Stronger Snowballs"
+filename = "StrongerSnowballs-Forge-1.20.1-13.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8tSjJyMS/versions/3q9LnjXD/StrongerSnowballs-Forge-1.20.1-13.0.3.jar"
+hash-format = "sha512"
+hash = "1fb614eec3763fca646916765eda275580c20a235eb0cf987edeea1b3511311bcbf44e30b5ff613f101c3696e3a4968cb66f4d4bd6e4d47278f0d0d800f3ba85"
+
+[update]
+[update.modrinth]
+mod-id = "8tSjJyMS"
+version = "3q9LnjXD"

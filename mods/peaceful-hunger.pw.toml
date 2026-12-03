@@ -1,0 +1,13 @@
+name = "Peaceful Hunger | UPDATED"
+filename = "peaceful_hunger-forge-1.20.1-2.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NGEcCZ3C/versions/9AGa9067/peaceful_hunger-forge-1.20.1-2.2.0.jar"
+hash-format = "sha512"
+hash = "329bbb018c8b181ffb8958c465298138259d9fc502895a17cfb5c2fde690f531b3908f7f40b50753e91c89620eb7563eee720a9adfd9657efe6f5cd66d5e24d2"
+
+[update]
+[update.modrinth]
+mod-id = "NGEcCZ3C"
+version = "9AGa9067"

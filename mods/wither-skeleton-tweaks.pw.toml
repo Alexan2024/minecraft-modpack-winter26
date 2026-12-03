@@ -1,0 +1,13 @@
+name = "Wither Skeleton Tweaks"
+filename = "WitherSkeletonTweaks-1.20.1-9.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RtE3n4Jo/versions/McPzWsg1/WitherSkeletonTweaks-1.20.1-9.1.0.jar"
+hash-format = "sha512"
+hash = "c63ecc9d339dc4d0eeab1f1d72227b9ab23940f032fd3d55f96e8eb8e39d3178f38beff2afb0b78d35ed35a8683321989f8587e6c30cb891616959760d3c1181"
+
+[update]
+[update.modrinth]
+mod-id = "RtE3n4Jo"
+version = "McPzWsg1"

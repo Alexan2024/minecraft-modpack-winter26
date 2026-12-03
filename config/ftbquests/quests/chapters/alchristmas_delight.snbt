@@ -1,0 +1,353 @@
+{
+	autofocus_id: "666F36303DD53ED8"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alchristmas_delight"
+	group: ""
+	icon: "moa_decor_holidays:pino_navideno"
+	id: "12DB98D98F76AA64"
+	images: [{
+		height: 3.0d
+		image: "kubejs:textures/imagenesnavida/delight.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: -0.5d
+		y: -2.5d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&rWelcome to &c&lChristmas Delight&r, an addon for &6&lFarmer's Delight&r that brings the spirit of the holidays to your kitchen! This mod adds a variety of &c&lChristmas-related recipes&r, focusing on the use of &e&lCinnamon&r and a new &e&lCinnamon Wood Set&r."
+				""
+				"To begin your festive crafting journey, you must first obtain the &e&lCinnamon Sapling&r. You will have to find this sapling in &6&lVillage chests&r, where it is most common in &6&lPlains Villages&r."
+				""
+				"Once you have the wood, you can cut it on the &6&lFarmer's Delight Cutting Board&r with an &7&lAxe&r to obtain &e&lCinnamon&r itself, which is used in many of the new recipes!"
+			]
+			id: "666F36303DD53ED8"
+			rewards: [{
+				id: "2D36944868AAB783"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "&f&lDiscover the &c&lChristmas Delight&f&l Mod and obtain your first &e&lCinnamon Sapling&f&l.&r"
+			tasks: [{
+				id: "0247DE50A073CF06"
+				type: "checkmark"
+			}]
+			title: "&6&lQuest: &r&eWelcome to Christmas Delight"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rMaster the basic baking recipe, requiring &f&lSugar&r, &f&lFlour&r, and &f&lIcing Powder&r, to create a simple, sweet treat."]
+			id: "66CE31BCDF64E6A3"
+			rewards: [
+				{
+					id: "76A735F6F46A0339"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63D54AEA2174DED9"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &e&lFrosted Sugar Cookie&f&l for a delightful snack.&r"
+			tasks: [{
+				id: "1C33F86C0EA50958"
+				item: "farmers_delight_christmas_editon:sugar_cookie"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eFrosted Sugar Cookie"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rBake the festive favorite using &8&lSpiced Dough&r (a ginger substitute) and various &6&lFrostings&r to make the iconic &c&lChristmas shapes and designs&r."]
+			id: "11C473F37BB8D712"
+			rewards: [
+				{
+					id: "627B8EA42BB1AAE6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6AB27A9DB2383558"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &8&lGingerbread Cookies&f&l with festive designs.&r"
+			tasks: [{
+				id: "01B938C4E5735CF1"
+				item: "farmers_delight_christmas_editon:baked_ginger_bread_ma"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eIconic Gingerbread Cookies"
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rProduce a batch of small, fluffy, gelatinous goodness using &f&lGelatin&r, &f&lSugar&r, and a touch of &f&lVanilla Extract&r."]
+			id: "798244247743F4E4"
+			rewards: [
+				{
+					id: "7DC7DBE0137C120A"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AE8DD13F04D0F5A"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &f&lMarshmallow&f&l treats with fluffy perfection.&r"
+			tasks: [{
+				id: "54C63A91E8E1B8AF"
+				item: "farmers_delight_christmas_editon:marshmallow"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eFluffy Mallow Creation"
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rBrew a nice, sweet, non-alcoholic drink using &f&lMilk&r, &f&lEggs&r, and &f&lSugar&r. Adding &e&lCinnamon&r enhances the flavor and grants a minor &6&lHaste buff&r."]
+			id: "42E7849CA6E2957A"
+			rewards: [
+				{
+					id: "35325987A52D75A6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AAFCDB45AB4A1F2"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &e&lEggnog&f&l for a festive holiday drink.&r"
+			tasks: [{
+				id: "02BF98930B6C6E0B"
+				item: "farmers_delight_christmas_editon:eggnog"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eSweet and Spicy Eggnog"
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rForge the classic holiday candy by boiling down &c&lPeppermint Extract&r and &c&lRed Food Coloring&r with &f&lSugar&r, then twisting it into its iconic shape."]
+			id: "033359E2D9D21941"
+			rewards: [
+				{
+					id: "3EDCC16AB4172C10"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7531628F85A66719"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft the &c&lIconic Candy Cane&f&l for the holidays.&r"
+			tasks: [{
+				id: "21202546FCE5AC78"
+				item: "farmers_delight_christmas_editon:candy_cane"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Iconic Striper"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rCombine &8&lHot Cocoa&r with a &f&lMarshmallow&r and a &c&lCandy Cane&r to create a highly nourishing drink that grants temporary &b&lHeat Resistance&r."]
+			id: "74FCC58297571A24"
+			rewards: [
+				{
+					id: "3264728316F6EA59"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2BF2C2B3568309E4"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &8&lHot Cocoa&f&l for warmth and comfort.&r"
+			tasks: [{
+				id: "5D415C809BCED545"
+				item: "farmersdelight:hot_cocoa"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eEnhanced Hot Cocoa"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rMelt and temper &8&lCocoa Beans&r and &f&lSugar&r to mold this delicious, but unhealthy, consumable item. It instantly restores &c&l18 hunger points&r."]
+			id: "18F8D174292DC311"
+			rewards: [
+				{
+					id: "0528FD9570268852"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "105AC16AD518B6F4"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &8&lChocolate Bar&f&l for a sweet treat.&r"
+			tasks: [{
+				id: "2EFFAE10573B2285"
+				item: "farmers_delight_christmas_editon:chocolate_bar"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eDeluxe Chocolate Bar"
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rSlice a &8&lChocolate Bar&r into six segments and wrap each one in actual &6&lGold Foil&r to create a currency that doubles as a snack."]
+			id: "002E79F68DC57895"
+			rewards: [
+				{
+					id: "0512FA5D88B9BB51"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AA635DD0C88314A"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &8&lChocolate Coins&f&l wrapped in gold.&r"
+			tasks: [{
+				id: "749F844F3952BB4B"
+				item: "farmers_delight_christmas_editon:chocolate_coin"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eGleaming Gold Chocolate"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rChill a mixture of &f&lMilk&r, &f&lSugar&r, and &f&lclean Snow Blocks&r in a &b&lfreezing barrel&r to create this bowl of sweet, frozen goodness."]
+			id: "1B38B49204DD92A0"
+			rewards: [
+				{
+					id: "7AE9C706C8F5A98C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5ABA133A8CCD8F2F"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &e&lIce Creams&f&l in a freezing barrel.&r"
+			tasks: [{
+				id: "640CB41CC911C3CC"
+				item: "farmers_delight_christmas_editon:vannila_ice_cream"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eSweet Snow Dessert"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rCraft the delicious &e&lCream Cheese and Berry Log&r dessert. This festive item is a type of cake or pastry log, perfect for a Christmas celebration, combining a creamy base with sweet &d&lberry flavors&r."]
+			id: "646A34F313EA528D"
+			rewards: [
+				{
+					id: "666F1438C47473B8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1093CB778C9D8A26"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &e&lCream Cheese and Berry Log&f&l for festive desserts.&r"
+			tasks: [{
+				id: "3851930286E2191C"
+				item: "farmers_delight_christmas_editon:cream_cheese_and_berry_log"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Fruity Festive Dessert Log"
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["666F36303DD53ED8"]
+			description: ["&rGrind &e&lCinnamon Bark&r into a fine powder. Essential for recipes, but WARNING: eating it raw causes a brief Combustion effect (low damage, high knockback)."]
+			id: "20F9D764C19D8688"
+			rewards: [
+				{
+					id: "176BD18969631000"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0453FF5FA4D5DA37"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			subtitle: "&f&lCraft &e&lCinnamon Powder&f&l from bark.&r"
+			tasks: [{
+				id: "054AB5197D56D68F"
+				item: "farmers_delight_christmas_editon:cinnamon"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eRefined Spice Powder"
+			x: -4.0d
+			y: 1.0d
+		}
+	]
+	title: " &l&fChristmas Delight"
+}

@@ -1,0 +1,13 @@
+name = "Slime Jump"
+filename = "slime-jump-forge-1.20.1-1.0.0(1).jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/m7rNOr2S/versions/V4tg8g8J/slime-jump-forge-1.20.1-1.0.0%281%29.jar"
+hash-format = "sha512"
+hash = "dfaf7413daf50699991c2218425ea5158ef45f57dca4f692687feb6948d8455628a5f018e4012655cf2aea32f772aeae4a1bdcd122bf4c2b7cc80371624749ed"
+
+[update]
+[update.modrinth]
+mod-id = "m7rNOr2S"
+version = "V4tg8g8J"

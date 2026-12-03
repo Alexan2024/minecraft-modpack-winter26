@@ -1,0 +1,13 @@
+name = "Realistic Nature 3D"
+filename = "3D Nature - MC 1.20.1 - 2.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bHYNVz5M/versions/BJInQvbV/3D%20Nature%20-%20MC%201.20.1%20-%202.0.0.zip"
+hash-format = "sha512"
+hash = "d3caaf12334fc42a8e29e04d091cb6dcc44b23469ae947d2f7f18ab3679aa6c1e1bfe47911763e0474ea48c638b17310c9dd9e0f2f7c430e120c6280108ff5ea"
+
+[update]
+[update.modrinth]
+mod-id = "bHYNVz5M"
+version = "BJInQvbV"

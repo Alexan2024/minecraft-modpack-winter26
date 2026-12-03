@@ -1,0 +1,13 @@
+name = "Freeze the Happy Ghasts"
+filename = "FHG-Forge-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9Ae5gWms/versions/DGYdnWbX/FHG-Forge-1.20.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "eb704834cecfcde974d063cfea51c564713fa3af7cf7a6a012c4c0c03b8a965d487a824d494864429d5e266ccdfdcde5c2409ecacc8912b670b88b1966bb2cca"
+
+[update]
+[update.modrinth]
+mod-id = "9Ae5gWms"
+version = "DGYdnWbX"

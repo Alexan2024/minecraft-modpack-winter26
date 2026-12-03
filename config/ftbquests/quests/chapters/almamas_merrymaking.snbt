@@ -1,0 +1,247 @@
+{
+	autofocus_id: "53601F7FD43E88B1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "almamas_merrymaking"
+	group: ""
+	icon: "maidensmerrymaking:christmas_music_disc_2"
+	id: "78176A9471534EEC"
+	images: [{
+		height: 3.0d
+		image: "kubejs:textures/imagenesnavida/mamas.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&fWelcome to &a&lMama's MerryMaking&r&f, a mod dedicated to celebrating winter holidays such as Christmas, Hanukkah, and Kwanzaa. This mod adds a vast collection of festive content, including blocks, items, mobs, and new functionalities."
+				""
+				"&fYour journey begins by finding the mod's guide book, which contains full descriptions of the blocks, items, and their uses and recipes."
+				""
+				"&fYou will find blocks like &f&ldecorative lights and garlands&r&f, magically changing snow-topped stairs, slabs, &f&ldecorative fences&r&f, doors, and mantels. There are also the &6&lChristmas trees&r&f that you can elegantly dress, &f&lcandleholder crowns&r&f, drinks and special interactable &6&lCandle holders for Hanukkah and Kwanzaa&r&f. Find the guide and start celebrating."
+			]
+			id: "53601F7FD43E88B1"
+			rewards: [{
+				id: "1FFD19D15E521A24"
+				type: "xp"
+				xp: 30
+			}]
+			subtitle: "&f&lDiscover the &a&lMama's MerryMaking&r&f&l Mod and obtain the essential guide book."
+			tasks: [{
+				id: "58C12EF4E1DE005F"
+				type: "checkmark"
+			}]
+			title: "&6&lQuest: &r&eWelcome to Mama’s MerryMaking"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["53601F7FD43E88B1"]
+			description: ["&fHunt down the rare &c&lChristmas Creeper&r&f, identifiable by its bright &c&lred and green wrapping&r&f. Defeat this hostile mob before it can detonate, as it drops an exclusive &c&lExplosive Present&r&f used for powerful holiday crafting."]
+			id: "28A03E2174FEBC38"
+			rewards: [
+				{
+					id: "278B3C742EFAC72B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F5D70A76AFF4DEB"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lKill a &c&lChristmas Creeper."
+			tasks: [{
+				entity: "maidensmerrymaking:christmas_creeper"
+				icon: "maidensmerrymaking:christmas_creeper_spawn_egg"
+				id: "752FE983D902FB90"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6&lQuest: &r&eNeutralize the Festive Threat"
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["53601F7FD43E88B1"]
+			description: ["&fCraft a strand of &f&lTwinkling Icicle Lights&r&f in the multi-colored version. These decorative lights are one of the four available light styles and can be placed horizontally, diagonally, or as a cap for roofs."]
+			id: "70FDB13A15B89A02"
+			rewards: [
+				{
+					id: "24FCBCE5BA0D4114"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5576AE4991CE95FD"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft &f&lTwinkling Icicle Lights&r&f&l Multi."
+			tasks: [{
+				id: "468DAEF19C883944"
+				item: "maidensmerrymaking:twinkling_lights_multi"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eMulticolored Twinkling Icicles"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53601F7FD43E88B1"]
+			description: ["&fCraft the &9&lMenorah&r&f block, a central item for Hanukkah decorations. This block is crafted alongside other &9&lHanukkah&r&f items like the &9&lDreidel&r&f and &9&lBelt&r&f."]
+			id: "23533754B91D15F2"
+			rewards: [
+				{
+					id: "14D5140E1B10B707"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "605A7E0FFE9EFD5D"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft the &9&lMenorah Block."
+			tasks: [{
+				id: "1E55584A695AEB15"
+				item: "maidensmerrymaking:menorah"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eCraft the Nine-Branched Candelabrum"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53601F7FD43E88B1"]
+			description: ["&fCraft this delightful holiday cookie, shaped like a miniature &6&lChristmas Tree&r&f. This treat uses basic cookie ingredients but requires a special &f&lcutter&r&f in the crafting process and can be frosted for extra aesthetic appeal."]
+			id: "7263198EA6DE356D"
+			rewards: [
+				{
+					id: "2866C9CFDE531741"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6EC9E0E7B5859B4F"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &6&lChristmas Tree Cookie."
+			tasks: [{
+				id: "2FD4E481EB0F1F40"
+				item: "maidensmerrymaking:tree_christmas_cookie"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Festive Shaped Cookie"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["53601F7FD43E88B1"]
+			description: ["&fCraft two distinct styles of the &9&lTier 1&r&f holiday-themed armor: the festive &c&lPenguin&r&f and the charming &f&lSnowman&r&f. These leather pieces are crafted in the &f&lCrafting Table&r&f, are deliberately tacky, and can be mixed, matched, and upgraded using a &f&lSmithing Table&r&f."]
+			id: "424A3F6B9E08FB2A"
+			rewards: [
+				{
+					id: "22AED045B5897FED"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57B670DC2804E4E4"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft &c&lUgly Christmas Sweater-Penguin&r&f&l and &c&lUgly Christmas Sweater-Snowman&r&f&l."
+			tasks: [
+				{
+					id: "7D661903FFAD66B2"
+					item: {
+						Count: 1
+						id: "maidensmerrymaking:red_ugly_christmas_sweater_leather"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11D65CF2A8F532BB"
+					item: {
+						Count: 1
+						id: "maidensmerrymaking:green_ugly_christmas_sweater_leather"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6&lQuest: &r&eThe Tacky Duo"
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["53601F7FD43E88B1"]
+			description: ["&fCraft two stylish pairs of holiday sleepwear: the classic &c&lPlaid&r&f and the fun &c&lStriped Pajama Pants&r&f. These leather armor pieces provide warmth and a cozy aesthetic for winter nights and can be mixed and matched with other festive apparel."]
+			id: "3192BDC6873DBEA1"
+			rewards: [
+				{
+					id: "037BBBBFE1D4E495"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7830934B79C6DAD0"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft &c&lPlaid Pajama Pants&r&f&l and &c&lStriped Pajama Pants&r&f&l."
+			tasks: [
+				{
+					id: "2D80389001E9576D"
+					item: {
+						Count: 1
+						id: "maidensmerrymaking:plaid_pajama_pants_leather"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2B094D4CCD45D69B"
+					item: {
+						Count: 1
+						id: "maidensmerrymaking:striped_pajama_pants_leather"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6&lQuest: &r&eThe Cozy Bottoms Collection"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: " &l&fMama's Merrymaking"
+}

@@ -1,0 +1,201 @@
+{
+	autofocus_id: "14A90392414DAA24"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alsnowy_spirit"
+	group: ""
+	icon: "moa_decor_holidays:creeper_nieve"
+	id: "28D135A2FBD574D4"
+	images: [{
+		height: 3.0d
+		image: "kubejs:textures/imagenesnavida/snowy.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&fWelcome to &bSnowy Spirit&r&f. This mod brings cozy winter comfort to your world with fresh decorations and mechanics that actually feel fun."
+				""
+				"&fKick off your adventure with &e&lSleds&r&f, the dopest way to travel around. They hit serious speed zooming downhill and glide smoothly over ice and snow. The best part? Tame a &9&lWolf&r&f and have it pull you around like a real arctic explorer."
+				""
+				"&fDuring &6&lWinter Time&r&f (Dec 20 – Jan 30) keep your eyes peeled for festive surprises. Villagers will hang &a&lWreaths&r&f on their doors, and babies will throw &f&lSnowballs&r&f left and right."
+				""
+				"&fFor the builders out there, things get sweet in two ways. Hunt down &6&lGinger&r&f in jungles to craft &6&lGingerbread Blocks&r&f, or spice up your builds with &c&lCany Cane Blocks&r&f. Stay frosty!"
+			]
+			id: "14A90392414DAA24"
+			rewards: [{
+				id: "51FA8955AE954467"
+				type: "xp"
+				xp: 30
+			}]
+			subtitle: "&f&lDiscover &bSnowy Spirit&r&f&l and embrace the winter vibes."
+			tasks: [{
+				id: "07F318C4A78AB538"
+				type: "checkmark"
+			}]
+			title: "&6&lQuest: &r&eWelcome to Snowy Spirit"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["11DA25D3D8A0F081"]
+			description: ["&fGather &e&lWood Planks&r&f to construct a sturdy &e&lSled&r&f. Once crafted, take it to a steep hill in a snowy biome and experience the thrill of a high speed descent, achieving maximum mobility on snow and ice!"]
+			id: "66FCF47E2F2C52C9"
+			rewards: [
+				{
+					id: "0BFBA9A96A5156AB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C95CC5C12BE9DE6"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &e&lSled&r&f&l and use it to sled down a slope."
+			tasks: [{
+				advancement: "snowyspirit:adventure/ride_sled_fast"
+				criterion: ""
+				id: "2CC153F58CC3C103"
+				type: "advancement"
+			}]
+			title: "&6&lQuest: &r&eWinter Thrill Ride"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["66FCF47E2F2C52C9"]
+			description: ["&fTame a &9&lWolf&r&f and craft a &a&lHarness&r&f. Attach the &a&lHarness&r&f to your previously crafted &e&lSled&r&f, then place a &e&lStorage Chest&r&f on the sled platform. The tamed &9&lWolf&r&f will now pull your goods across snowy terrain, granting you increased carrying capacity and mobility in winter biomes."]
+			id: "19D69646998DA363"
+			rewards: [
+				{
+					id: "46FE941BB04F5EAC"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5FCDA6132DA4714B"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lHarness a tamed &9&lWolf&r&f&l to a &e&lSled&r&f&l with a &e&lChest."
+			tasks: [{
+				advancement: "snowyspirit:adventure/sled_with_wolf"
+				criterion: ""
+				id: "4E88ACDD6BC52F05"
+				type: "advancement"
+			}]
+			title: "&6&lQuest: &r&eLoyal Canine Hauler"
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["14A90392414DAA24"]
+			description: [
+				"&fTime to chill out, literally! Pack your warmest gear and head toward colder climates until you find the vast, flat horizon of the &bSnowy Plains&r&f."
+				""
+				"&fThis isn't just empty land; it's a winter wonderland perfect for gathering heaps of &fSnow&r&f for your builds."
+				""
+				"&fKeep your eyes peeled while exploring! This biome is the favorite home of the adorable &6&lShiba Enaga&r&f. You definitely want to meet these fluffy little friends."
+			]
+			id: "11DA25D3D8A0F081"
+			rewards: [
+				{
+					id: "740DADB6EF45BBAA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70725F74D4D9DC51"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lJourney to the &bSnowy Plains&r&f&l!"
+			tasks: [{
+				biome: "minecraft:snowy_plains"
+				icon: "minecraft:snow_block"
+				id: "20AF769571C93313"
+				type: "biome"
+			}]
+			title: "&6&lQuest: &r&eIcy Expanse Discovery"
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["14A90392414DAA24"]
+			description: ["&fCraft a &6&lGingerbread Golem&r&f by placing a &e&lPumpkin&r&f on a &6&lGingerbread Block&r&f and adding a &f&lGumdrop Button&r&f. Observe these funny creatures as they follow their owner, can be commanded to sit and surprisingly you can even take a bite out of them when hungry. Find one naturally spawning in a &6&lGingerbread House&r&f structure in snowy biomes."]
+			id: "68DE2CB7C501D805"
+			rewards: [
+				{
+					id: "28EB3F83AEFE68DF"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "58E4BE140AF3AE05"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lSee a &6&lGingerbread Golem."
+			tasks: [
+				{
+					icon: "christmas_culinary_decorations:gingerbreadhand"
+					id: "49454087337627DE"
+					observe_type: 5
+					timer: 0L
+					to_observe: "snowyspirit:gingerbread_golem"
+					type: "observation"
+				}
+				{
+					id: "3E59A312BFF5A2F9"
+					item: "snowyspirit:gingerbread"
+					type: "item"
+				}
+			]
+			title: "&6&lQuest: &r&eLiving Cookie Creation"
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["14A90392414DAA24"]
+			description: ["&fCraft this charming decorative item by combining &f&lGlass&r&f for the dome and a &f&lSmooth Stone Slab&r&f for the base. When shaken, the globe simulates a gentle snowfall, capturing a tiny, perfect piece of winter within your home."]
+			id: "59528DEAC0CAF7AF"
+			rewards: [
+				{
+					id: "7C4DD0FAE92A9279"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "246A3D17EF903BAB"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &e&lSnow Globe."
+			tasks: [{
+				id: "7232EB31513680D6"
+				item: "snowyspirit:snow_globe"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eEnchanted Tiny World"
+			x: -0.5d
+			y: 1.0d
+		}
+	]
+	title: " &l&fSnowy Spirit"
+}

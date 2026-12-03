@@ -1,0 +1,13 @@
+name = "Stackable Stew and Soup"
+filename = "stackable_stew_and_soup-forge-1.20.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zqFS0wQJ/versions/GCfRvnKd/stackable_stew_and_soup-forge-1.20.1-2.1.0.jar"
+hash-format = "sha512"
+hash = "7226db174ee6cd5854a309130aa2aa2000832ba59bf0b779cbffcd4c9062b6ec7bf7ee9e33411c7a0e43fa8cff348ee32199b292ae0f8337951499bcaf9ceac6"
+
+[update]
+[update.modrinth]
+mod-id = "zqFS0wQJ"
+version = "GCfRvnKd"

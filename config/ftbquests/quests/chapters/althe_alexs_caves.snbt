@@ -1,0 +1,340 @@
+{
+	autofocus_id: "03C5585851407DEB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "althe_alexs_caves"
+	group: ""
+	icon: "moa_decor_holidays:corona_navidena"
+	id: "6EE4BB944DCFB124"
+	images: [{
+		height: 2.0d
+		image: "kubejs:textures/imagenesnavida/alex.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&rWelcome to &e&lAlex's Caves&r, a large Forge mod that adds six new, exceedingly rare cave biomes to the Overworld. These subterranean destinations, including the &c&lMagnetic Caves&r, &a&lPrimordial Caves&r, &2&lToxic Caves&r, &9&lAbyssal Chasm&r, &8&lForlorn Hollows&r, and &d&lCandy Cavity&r, contain unique blocks, items, mobs, and mechanics."
+				""
+				"To begin your search for these hidden biomes, you must first find an &6&lUnderground Cabin&r anywhere in the Overworld. Inside, you will find loot barrels containing &8&lCave Tablets&r and the &8&lCave Compendium&r. Obtain this Compendium, which is your complete guide to finding and exploring every biome in the mod!"
+			]
+			id: "03C5585851407DEB"
+			rewards: [{
+				id: "559C99EA7BD6E59D"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "&f&lDiscover &e&lAlex's Caves Mod&f&l and obtain the essential guide book.&r"
+			tasks: [{
+				id: "5A1FF8148C476CBD"
+				title: "Welcome!"
+				type: "checkmark"
+			}]
+			title: "&6&lQuest: &r&eWelcome to Alex’s Caves"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["03C5585851407DEB"]
+			description: [
+				"&r&d&lThe Candy Cavity&r is a mysterious underground biome that defies all logic and expectation, a deeply unnatural place made almost entirely of candy and truly a marvel to behold. To find it, you must first locate an &6&lUnderground Cabin&r and use the &8&lCave Compendium&r and &8&lCave Tablets&r to map its exact location."
+				""
+				"Inside, the terrain sprawls across &e&lBlocks of Chocolate&r, &e&lFrosted Blocks of Chocolate&r, and &f&lCake Layers&r that form the foundation. You will discover roads paved with &6&lRock Candy&r and rivers flowing with &5&lPurple Soda&r. Watch for the glow of &a&lSundrops&r, magical gummy candies that light your path, and massive &f&lIce Cream&r formations jutting up from the floor."
+				""
+				"This realm is believed to be the product of sinister magical experiments performed by the native sorcerer, the &5&lLicowitch&r, so savor the sweetness but stay alert for the hidden horrors lurking within."
+			]
+			icon: "alexscaves:chiseled_candy_cane_block"
+			id: "648B791DCE9470AF"
+			rewards: [
+				{
+					id: "6B6A8DB917E1A29D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F2CC9E1A10ED320"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lVisit the Candy Cavity&f&l, the mysterious and sweet underground world.&r"
+			tasks: [{
+				biome: "alexscaves:candy_cavity"
+				id: "5DF4428F9E8A964D"
+				type: "biome"
+			}]
+			title: "&6&lQuest: &r&eExploring the Candy Cavity"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["648B791DCE9470AF"]
+			description: [
+				"&r&c&lGumbeeper&r is a curious mechanical creeper that patrols the &d&lCandy Cavity&r. This clumsy mob has low health but makes up for it by attacking with a barrage of bouncing &d&lgumballs&r.  "
+				""
+				"Once it has fired most of its limited ammunition, it switches tactics and rushes toward its target, exploding in a final flurry of &d&lgumballs&r. The ricocheting gumballs can anger other denizens of the cavity, something you can cleverly use to your advantage.  "
+				""
+				"Your goal is to slay the &c&lGumbeeper&r before its final explosion to claim its valuable loot, including &7&lgunpowder&r and a &d&lPile of Gumballs&r."
+			]
+			id: "1C3ABE225290BCCE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53E868076D0AE319"
+					table_id: 1391726997810282748L
+					type: "random"
+				}
+				{
+					id: "48BF93DCC4B21935"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "273C26EBD60C3740"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lDefeat the Gumbeeper&f&l, the gumball-shooting mechanical creeper.&r"
+			tasks: [{
+				entity: "alexscaves:gumbeeper"
+				id: "1306FF860395A745"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6&lQuest: &r&eSlaying the Gumbeeper"
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["648B791DCE9470AF"]
+			description: [
+				"&r&c&lCaniac&r is a common hostile mob made entirely of peppermint candy, found all throughout the &d&lCandy Cavity&r biome. This aggressive skeletal monster sprints after its foes, swinging its cane-like arms at high speed and dealing rapid damage once it reaches its target."
+				""
+				"If its victim is between 4 and 12 blocks away, it performs a sudden lunge to close the distance. &c&lCaniacs&r will also flee from wolves that come within 10 blocks, a weakness you can exploit."
+				""
+				"When defeated, they drop &c&lCandy Canes&r, and one of them may be a &c&lSharpened Candy Cane&r, which serves as a handy quick weapon or crafting ingredient. Slay this candy monster to claim its sweet rewards."
+			]
+			id: "621B473439196628"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "174A4090739C0B87"
+					table_id: 1391726997810282748L
+					type: "random"
+				}
+				{
+					id: "19D9874BB4DDD5CB"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "23F48366DA7B5702"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lDefeat the Caniac&f&l, the aggressive candy cane monster.&r"
+			tasks: [{
+				entity: "alexscaves:caniac"
+				id: "2426DD0871C17EEC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6&lQuest: &r&eSlaying the Caniac"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["648B791DCE9470AF"]
+			description: [
+				"&r&6&lCaramel Cube&r is a rare hostile mob found in the &d&lCandy Cavity&r, acting as a tougher, oozing variant of a standard slime. This sticky monster hops after adventurers without letting up, always trying to close the gap."
+				""
+				"Whenever it takes damage, it leaves behind puddles of melted caramel that cling to the ground, slowing any player or mob that steps into them for two seconds. The cubes appear in three different sizes and split into smaller &6&lCaramel Cubes&r when defeated."
+				""
+				"You need to keep your distance and play around the sticky puddles, as they can quickly lock down even a well-equipped target and turn the fight in the cube’s favor."
+			]
+			id: "11FCF4A5B5B8948D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7E397335BA7CF373"
+					table_id: 1391726997810282748L
+					type: "random"
+				}
+				{
+					id: "546A0BC1FB47B4AA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "50FB364EA0A2D6B4"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lDefeat the Caramel Cube&f&l and overcome its sticky, movement-impeding traps.&r"
+			tasks: [{
+				entity: "alexscaves:caramel_cube"
+				id: "688036647A8A51AE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6&lQuest: &r&eSlaying the Caramel Cube"
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["648B791DCE9470AF"]
+			description: [
+				"&r&5&lThe Licowitch&r is a hostile sorcerer mob dwelling in &d&lLicoroot Towers&r within the &d&lCandy Cavity&r, and many believe it is responsible for the dimension’s creation. This highly mobile foe teleports up to 16 blocks every 10 seconds and uses a mix of spells, tossing &2&lpotions of hunger&r and summoning &5&lHexes&r as well as flying &c&lpeppermints&r to harass intruders."
+				""
+				"When its health drops below full, it grabs a &c&lCandy Cane&r and heals 5 HP, and it can also call in another candy creature to fight by its side. Upon defeat, the Licowitch has a rare chance to drop its &d&lSweet Staff&r or &e&lRadiant Essence&r, a powerful ingredient infused with the biome’s magic, so be ready for a chaotic battle."
+			]
+			id: "1A42A360EF86BCC7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "79B63300BCD16F01"
+					table_id: 1391726997810282748L
+					type: "random"
+				}
+				{
+					id: "1E44D9A0444FFDDA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "472551BBF071B960"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lDefeat the Licowitch&f&l, the sorcerer responsible for the Candy Cavity.&r"
+			tasks: [{
+				entity: "alexscaves:licowitch"
+				id: "442A8E3D6607B957"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6&lQuest: &r&eSlaying the Licowitch"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["312B6F9AC8DAC6F1"]
+			description: [
+				"&r&b&lFrostmint Spear&r is a unique stackable weapon that works in both melee and ranged combat, and unlike most weapons it has no durability, letting you swing it indefinitely. This spear deals &b&l4 damage&r whether used up close or thrown, and when thrown it travels in a clean ballistic arc toward its target."
+				""
+				"To craft it, you combine several &d&lCandy Cavity&r components, including &b&lFrost Mints&r and &c&lPeppermint Powder&r. Once the spear lands after being thrown, it creates a freezing cloud after a short delay, chilling nearby mobs by damaging and slowing them. Forge this spear and command the chilling power of mint."
+			]
+			id: "1433CE04B790AB0C"
+			optional: true
+			rewards: [
+				{
+					id: "464810E2DE7336B5"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "538FCEF927948CA3"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lCraft a Frostmint Spear&f&l, a stackable weapon that creates a freezing cloud.&r"
+			tasks: [{
+				id: "06659F60376DAE77"
+				item: "alexscaves:frostmint_spear"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eForging the Frostmint Spear"
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["648B791DCE9470AF"]
+			description: [
+				"&c&lCandy Canes&r are a delicious holiday treat and a super important crafting ingredient within the &d&lCandy Cavity&r!"
+				""
+				"You can find them naturally growing across the biome in sweet clusters, dropping between &a&l1&r and &a&l4&r canes when broken. They also drop from the mischievous &c&lCaniacs&r; take one down and you might get &a&l0&r to &a&l2&r &c&lCandy Canes&r. You can even loot them from &6&lLoot Barrels&r hidden inside &5&lLicowitch Towers&r or from &e&lGingerbarrels&r "
+				"scattered around the cozy &d&lGingerbread Towns&r.  "
+				""
+				"Best of all, you can eat them to restore &a&l2 hunger points&r or use them in plenty of &d&lCandy Cavity&r crafting recipes. Sweet adventures await!"
+			]
+			id: "312B6F9AC8DAC6F1"
+			optional: true
+			rewards: [
+				{
+					id: "1411889BC8C3FCBE"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "118DC82F42179975"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lObtain &6&lCandy Canes&f&l: an edible food item and essential crafting ingredient.&r"
+			tasks: [{
+				id: "7F8E0BC62F4D5D4B"
+				item: "alexscaves:candy_cane"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eObtain Candy Canes"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["648B791DCE9470AF"]
+			description: [
+				"&r&d&lRainbounce Boots&r are a unique piece of armor that grant complete immunity to fall damage and let you bounce on any block as if it were a Slime Block. When equipped, every landing sends you back into the air while leaving a colorful rainbow trail behind you."
+				""
+				"To craft these essential boots, you will need &d&lSweet Tooth&r, &d&lLicoroot Vines&r, and &a&lGelatin&r. While bouncing, holding Left Shift lets you cancel the bounce and land safely, still ignoring all fall damage, making these low-durability boots perfect to pair with &c&lCandy Cane Hooks&r for safe, high-flying movement."
+			]
+			id: "50180BB27D1AC1C8"
+			rewards: [
+				{
+					id: "77B22BE2D16E7BF9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47C18C34923947A2"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&e&lCraft the Rainbounce Boots&f&l to gain fall damage immunity and bouncing ability.&r"
+			tasks: [{
+				id: "5D4AA8DB5E0BD4DC"
+				item: {
+					Count: 1
+					id: "alexscaves:rainbounce_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eForging the Rainbounce Boots"
+			x: -1.5d
+			y: 3.5d
+		}
+	]
+	title: " &l&fAlex’s Caves"
+}

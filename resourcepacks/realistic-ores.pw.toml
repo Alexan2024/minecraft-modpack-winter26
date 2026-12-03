@@ -1,0 +1,13 @@
+name = "Realistic Ores 3D"
+filename = "3D Ores - MC 1.20.1 - 1.0.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rYGgbogi/versions/R4EO66GB/3D%20Ores%20-%20MC%201.20.1%20-%201.0.1.zip"
+hash-format = "sha512"
+hash = "fd2833f7b98e35da826ec092647e7e8639047c81cca0c022f51c8294512f0431c8427d32c954dba55ba31c9bc2a2568234b436066d0d0d7b3813da32660cfeb6"
+
+[update]
+[update.modrinth]
+mod-id = "rYGgbogi"
+version = "R4EO66GB"

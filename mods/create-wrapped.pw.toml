@@ -1,0 +1,13 @@
+name = "Create: Wrapped"
+filename = "create_wrapped-1.0.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/93UfVKfq/versions/aq1oNycd/create_wrapped-1.0.3-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "7b734fd5cacdc04bc9bb15c7dc89a81ead3070036664994f562c8992b29a013a0b789caec0b3efb6f3b1221a955db4bfe23d4f3bdaffc8942d5c5ff0fd0c1a0a"
+
+[update]
+[update.modrinth]
+mod-id = "93UfVKfq"
+version = "aq1oNycd"

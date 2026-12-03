@@ -1,0 +1,259 @@
+{
+	autofocus_id: "5535809CF059F6C1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "almoa_decor_holidays"
+	group: ""
+	icon: "moa_decor_holidays:regalo_magenta"
+	id: "431A1E8BECCAEFD8"
+	images: [{
+		height: 3.0d
+		image: "kubejs:textures/imagenesnavida/decor.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&fWelcome to &6&lMOA DECOR: HOLIDAYS&r&f, a decoration mod that seeks to add new holiday-themed objects to set your buildings. This mod serves as a perfect complement to other furniture mods."
+				""
+				"&fYour goal is to explore the vast catalog, as you can find hundreds of different objects and elements with which to decorate your world. Start collecting these festive items to bring holiday cheer to all your buildings."
+			]
+			id: "5535809CF059F6C1"
+			rewards: [{
+				id: "679E757BBB8D9AEF"
+				type: "xp"
+				xp: 30
+			}]
+			subtitle: "&f&lDiscover the &6&lMOA DECOR: HOLIDAYS&r&f&l Mod and begin your festive decorating."
+			tasks: [{
+				id: "24B62B92D42A0067"
+				type: "checkmark"
+			}]
+			title: "&6&lQuest: &r&eWelcome to MOA DECOR: HOLIDAYS"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fCraft the special &c&lChristmas Creeper Pumpkin&r&f block, an item combining the festive colors of the holidays with a volatile mob design. This block serves as a unique and slightly threatening decoration piece."]
+			id: "75E27E77896615FD"
+			rewards: [
+				{
+					id: "343454F545365677"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59296B49DF5D2DC7"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &c&lChristmas Creeper Pumpkin."
+			tasks: [{
+				id: "2045554762F41590"
+				item: "moa_decor_holidays:clabaza_creeper_nav"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Explosive Decoration"
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fCraft this specialized block, which is a version of the &c&lChristmas Creeper Pumpkin&r&f that incorporates a &e&light source&r&f, turning the festive, volatile design into a unique, glowing lantern for holiday illumination."]
+			id: "7C85BD6B35AC2FBA"
+			rewards: [
+				{
+					id: "6D45086C77F12CBB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E18C196FC6DA419"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &c&lChristmas Creeper Lantern Pumpkin."
+			tasks: [{
+				id: "044169423B8DD70D"
+				item: "moa_decor_holidays:calabaza_creeper_nav_l"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Glowing Festive Threat"
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fCraft the decorative &c&lRed Gift&r&f, one of the different types of presents that can be added to your inventory. Presents come in both big and small sizes and are actually inventories that can be collected and placed."]
+			id: "7B36A3F88887EF7A"
+			rewards: [
+				{
+					id: "64DBBD59E67DBDDA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "29DF7B86F29C8A99"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &c&lRed Gift."
+			tasks: [{
+				id: "1A6EF72DC73FDD95"
+				item: "moa_decor_holidays:regalo_rojo"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Simple Red Present"
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fCraft the decorative &c&lRed Christmas Stocking&r&f. While you can place it near a furnace or door, this particular stocking does not open the inside for viewing. It is purely for decoration."]
+			id: "53B9EF563A038409"
+			rewards: [
+				{
+					id: "237231051FBB88C6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E32A047E73F2B82"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &c&lRed Christmas Stocking."
+			tasks: [{
+				id: "0F0F67C21E250E04"
+				item: "moa_decor_holidays:bota_nroja"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Simple Red Hanger"
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fCraft the &a&lChristmas Pine&r&f, which is one of the four types of &a&lChristmas trees&r&f that can be decorated. The pine is created in three sections: a large bottom base, a middle base, and a top base. Once placed, it can be adorned with ornaments and a topper."]
+			id: "030A210912F64520"
+			rewards: [
+				{
+					id: "634C6499D627ED14"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D15E92E029B848D"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft the &a&lChristmas Pine Base."
+			tasks: [{
+				id: "20EEA7CF5758E222"
+				item: "moa_decor_holidays:pino_navideno"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Essential Holiday Evergreen"
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fCraft the &c&lChristmas sled&r&f, which is a functional vehicle for navigating snowy biomes. This sled can be pulled by a &f&lWolf&r&f or used for a thrilling descent down a snow-covered slope."]
+			id: "5CE7E01817753958"
+			rewards: [
+				{
+					id: "708FBD514D9A971E"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AF61B13EF6E84B9"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &c&lChristmas Sled."
+			tasks: [{
+				id: "62D5FCC1CD407C99"
+				item: "moa_decor_holidays:trineo"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eCraft the Festive Carrier"
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fLocate the &a&lElf Woman&r&f Christmas item, which serves as a decorative mob or statue, adding a touch of Santa's workshop to your Christmas Wonderland. This decoration is one of the many festive items added by the mod."]
+			id: "1AD6B8FE28256D9A"
+			rewards: [
+				{
+					id: "20A8FDFAEBBF2005"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46E5194AE08C5764"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lFind the &a&lElf Woman&r&f&l Christmas decoration."
+			tasks: [{
+				id: "720E4AE613B6EBC8"
+				item: "moa_decor_holidays:duende_navidena"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eThe Festive Helper"
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5535809CF059F6C1"]
+			description: ["&fCraft the &6&lChristmas Star&r&f, which is the decoration used for the very top part of the &a&lChristmas tree&r&f. The star looks really incredible and is different from the &f&lChristmas tree topper&r&f, which is mostly used in European countries."]
+			id: "601B8D51CBCA0E30"
+			rewards: [
+				{
+					id: "73BFA3D6D816DA4B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18A370E61820E5BC"
+					table_id: 4573767837343147852L
+					type: "random"
+				}
+			]
+			subtitle: "&f&lCraft a &6&lChristmas Star."
+			tasks: [{
+				id: "208629E7B4161851"
+				item: "moa_decor_holidays:estrella_navidena"
+				type: "item"
+			}]
+			title: "&6&lQuest: &r&eCraft the Tree Topper Star"
+			x: 1.5d
+			y: 1.5d
+		}
+	]
+	title: " &l&fMOA DECOR: HOLIDAYS"
+}

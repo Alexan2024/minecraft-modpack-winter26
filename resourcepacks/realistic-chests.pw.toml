@@ -1,0 +1,13 @@
+name = "Realistic Chests"
+filename = "Realistic Chests - 2.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/e2fAZfFz/versions/SWvAd7oS/Realistic%20Chests%20-%202.0.zip"
+hash-format = "sha512"
+hash = "3103226c0db5dd8187e565815ea27c97253894f20b52fe85f4b80da6416fe4e502cf6794cf12d400a76bbf15c593967e20bf4793502a4b2a073ca3910ae88023"
+
+[update]
+[update.modrinth]
+mod-id = "e2fAZfFz"
+version = "SWvAd7oS"

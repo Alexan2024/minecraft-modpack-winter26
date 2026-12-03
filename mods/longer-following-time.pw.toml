@@ -1,0 +1,13 @@
+name = "Longer Following Time"
+filename = "longer_following_time-merged-1.20.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aQBO03zj/versions/awLWvVAR/longer_following_time-merged-1.20.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "41abb98b33976bf2d6e623b3a32e7e63d8bf4153c94fb2e690f1c276108bb87d8082b2c649cfe7c70000a83d865704d1f5f874ffea8c7f3660ef7929be4b70ae"
+
+[update]
+[update.modrinth]
+mod-id = "aQBO03zj"
+version = "awLWvVAR"

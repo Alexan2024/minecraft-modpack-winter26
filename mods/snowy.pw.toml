@@ -1,0 +1,13 @@
+name = "Snowy"
+filename = "snowy-forge-2.2.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/V5AokBLJ/versions/GPuvJJqk/snowy-forge-2.2.1%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "00693ddae7ab4fc066e4aae595e1c714434b9d849fe540282fd1d641a0a54467c355db72f040434580478233f6842e41051be13c5a02508b2ccbb87584fb8c6f"
+
+[update]
+[update.modrinth]
+mod-id = "V5AokBLJ"
+version = "GPuvJJqk"

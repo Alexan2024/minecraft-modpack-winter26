@@ -1,0 +1,13 @@
+name = "Snowballs Freeze Mobs"
+filename = "snowballsfreezemobs-1.20.1-4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ETKe9DNz/versions/eSagwzva/snowballsfreezemobs-1.20.1-4.1.jar"
+hash-format = "sha512"
+hash = "f4d813d9250d03338657a748eb21f91b2f55df09fed22d968b664b655be829fa32da86963853f43eb01da81309fd317046ec0d90c5f1972ab85d2010ccd37479"
+
+[update]
+[update.modrinth]
+mod-id = "ETKe9DNz"
+version = "eSagwzva"

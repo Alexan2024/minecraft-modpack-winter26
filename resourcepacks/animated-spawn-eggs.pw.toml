@@ -1,0 +1,13 @@
+name = "Animated Spawn Eggs"
+filename = "Animated Spawn Eggs - MC 1.20.1 - 1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/H1XEid4k/versions/lExNDC77/Animated%20Spawn%20Eggs%20-%20MC%201.20.1%20-%201.0.0.zip"
+hash-format = "sha512"
+hash = "6647ed236ca890bc2d25ec91564f0de023d488430722721647c356f5829103b5b5d7e2ead02db5c92292abfe5624b7b6695529a9193c0d6969ae77327c635ff3"
+
+[update]
+[update.modrinth]
+mod-id = "H1XEid4k"
+version = "lExNDC77"

@@ -1,0 +1,5 @@
+# Whether charged lightning effects on tools and armor are enabled at all.
+lightning_effects_enabled = true
+# Automatically disable items overlapping with Vanilla Backport (copper tools, armor, nugget, horse armor, chains, and golem) when Vanilla Backport is detected.
+auto_disable_vanilla_backport_items = true
+

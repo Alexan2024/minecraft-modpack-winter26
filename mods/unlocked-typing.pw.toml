@@ -1,0 +1,13 @@
+name = "Unlocked Typing"
+filename = "unlocked_typing-merged-1.20.1-3.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mi8k2ip4/versions/P8xq6P8W/unlocked_typing-merged-1.20.1-3.0.1.jar"
+hash-format = "sha512"
+hash = "1d512fc0a7fe21f87e8ccbd8a859542907ba951517ddba1194b9c4f1e6dae9c3c9b21e17889ef13d8b7088e03475626bd64ef1212a98362df316656231ec6e06"
+
+[update]
+[update.modrinth]
+mod-id = "Mi8k2ip4"
+version = "P8xq6P8W"

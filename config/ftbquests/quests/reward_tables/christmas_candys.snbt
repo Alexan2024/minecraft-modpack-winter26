@@ -1,0 +1,13 @@
+{
+	id: "3F79499D7DF1E74C"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ item: "croptopia:candy_corn" }
+		{ item: "supplementaries:candy" }
+		{ item: "farmers_delight_christmas_editon:candy_cane_bit_ice_cream" }
+		{ item: "farmers_delight_christmas_editon:candy_cane_and_chocolate_chip_ice_cream" }
+		{ item: "farmers_delight_christmas_editon:hot_cocoa_with_marshmallows_and_candy_cane" }
+	]
+	title: "Christmas candys"
+}

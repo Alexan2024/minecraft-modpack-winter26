@@ -1,0 +1,13 @@
+name = "Mob Drops Recipes [Nether]"
+filename = "mob_drops_recipes_nether-merged-1.20.1-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZZwVawuB/versions/nRPlXeBs/mob_drops_recipes_nether-merged-1.20.1-2.1.1.jar"
+hash-format = "sha512"
+hash = "8b340b21efdb09a930bde6dbc69a6e10caf72c62e1ff478caa355ef5fcb9aada5b84b54b2e270210a515cd74b9cd4acc2eee27191ed85d22475983172370cf54"
+
+[update]
+[update.modrinth]
+mod-id = "ZZwVawuB"
+version = "nRPlXeBs"

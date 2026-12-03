@@ -1,0 +1,13 @@
+name = "Minimal Fire"
+filename = "Minimal Fire - MC 1.20.1 - 1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ah02LfnS/versions/7wilspGF/Minimal%20Fire%20-%20MC%201.20.1%20-%201.0.0.zip"
+hash-format = "sha512"
+hash = "7ab47198497075849d8b3f0ded487da303decb6c1767e2c2d65ce54e46dbea0114e7964b78ba269a15b02b6a4542a4f677343ddedff992957a6d12440eb4aa99"
+
+[update]
+[update.modrinth]
+mod-id = "ah02LfnS"
+version = "7wilspGF"

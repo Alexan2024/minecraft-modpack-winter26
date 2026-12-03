@@ -1,0 +1,13 @@
+name = "Realistic Redstone 3D"
+filename = "3D Redstone - MC 1.20.1 - 1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wiWzMmjL/versions/9XuBnI3x/3D%20Redstone%20-%20MC%201.20.1%20-%201.0.0.zip"
+hash-format = "sha512"
+hash = "7eb65ad662fc0c66128b6c510e24c81d844f73d77c58211e1aa562165db8db85f5824a262ad1b843fc7e4b6754c881e00b9e684e30dddf427a39ffd725aff99b"
+
+[update]
+[update.modrinth]
+mod-id = "wiWzMmjL"
+version = "9XuBnI3x"

@@ -1,0 +1,13 @@
+name = "Animal Armor Trims - Horse & Wolf"
+filename = "animal_armor_trims-forge-1.20.1-2.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YmFaSpcI/versions/8QEbBeJ0/animal_armor_trims-forge-1.20.1-2.3.1.jar"
+hash-format = "sha512"
+hash = "b19f4391b39b15c96e5d47506f95fe0f702b6621c8dd11e89f0bf1a83453d1425810be30b3962c5ea91bdeb505ffea7a0da27a88fbfa16c6856844090a7d269d"
+
+[update]
+[update.modrinth]
+mod-id = "YmFaSpcI"
+version = "8QEbBeJ0"

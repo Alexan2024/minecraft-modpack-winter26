@@ -1,0 +1,13 @@
+name = "Better Crossbows"
+filename = "Better_Crossbows-Forge-1.20.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c34f5e01bcbb0590cedf8111db357041766a8d2e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9172968
+project-id = 1402632

@@ -1,0 +1,13 @@
+name = "New Shield Variants"
+filename = "new_shield_variants-forge-1.20.1-2.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/w5Fni7I5/versions/oWa7d3BK/new_shield_variants-forge-1.20.1-2.2.0.jar"
+hash-format = "sha512"
+hash = "b1fcc9da43fa8d2c2194715b4c4e213f2b5111187a5be00f65f018f9298b771c980ade0c136f6c0bca2db2a6e408b8b04595eb56e2297e899697d8014ecf9c6d"
+
+[update]
+[update.modrinth]
+mod-id = "w5Fni7I5"
+version = "oWa7d3BK"

@@ -1,0 +1,13 @@
+name = "More Beautiful Torches"
+filename = "more_beautiful_torches-merged-1.20.1-3.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C341qvJ5/versions/t12g3O5G/more_beautiful_torches-merged-1.20.1-3.1.1.jar"
+hash-format = "sha512"
+hash = "6dc79e054aeaefcadb84a44d586adce3046f2e8866257f23dbd936aceceee5ca358a210d4bb2af9324c19ae3d760c3b7ebd19cd52ab9efa7c82a0cb18910c141"
+
+[update]
+[update.modrinth]
+mod-id = "C341qvJ5"
+version = "t12g3O5G"
