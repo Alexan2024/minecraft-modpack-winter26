@@ -1,0 +1,13 @@
+name = "Dynamic Trees - Croptopia"
+filename = "DynamicTreesCroptopia-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TIF8EckY/versions/mAc65K16/DynamicTreesCroptopia-1.20.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "62904fe25f7fb84f164175804c3c0176771c4c4e6a7fa8174e1b15173b241620740aea9355d95d1122f8aded0ce59c70c6429c5927b985df817c649a700cba1f"
+
+[update]
+[update.modrinth]
+mod-id = "TIF8EckY"
+version = "mAc65K16"

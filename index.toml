@@ -3692,7 +3692,7 @@ metafile = true
 
 [[files]]
 file = "mods/aether.pw.toml"
-hash = "6f87edf40bf0be7e7e266f9e2ff0bf7584c6bedff7975bad3259a21a60d1e598"
+hash = "1aaba088a650cc1499e1871cfa92f97e3d10a9d8c612fbd784b36c12382196de"
 metafile = true
 
 [[files]]
@@ -4151,8 +4151,43 @@ hash = "11b0dc50846faa119fbe53558138d23fe840586b4b7a434e0835b0f25744182b"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-trees-addon-lib.pw.toml"
+hash = "87d5524d15d21863dd4649729158d49ef4455a0031f3c0da8337bc9c8e52a444"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-trees-aether.pw.toml"
+hash = "05ee6eaee10ec2543bf849b7b9ca33b358e016b281b9b0665d2724513fad0c16"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-trees-bwg.pw.toml"
+hash = "9c9d3c7d84db036a4e45d6249f8212a78618d5ea8a3d33ccc87b51cba1237dec"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-trees-croptopia.pw.toml"
+hash = "7fbd9902dbc45f54e99cfdb65d827fea8167d85e305e1357627d321413e76dc2"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-trees-ecologics.pw.toml"
+hash = "6b348934c013e4d6bc61dd41cdcc73d716ca5dc18ab69877269ebefcdc3d54d6"
+metafile = true
+
+[[files]]
+file = "mods/dynamictrees-vanillabackport.pw.toml"
+hash = "9d6ca986a01b6837515bebd453122d72ef0441ecbce829c9d48b02fc258da0ed"
+metafile = true
+
+[[files]]
 file = "mods/dynamictrees.pw.toml"
-hash = "b299c3a87b88255dcdc93723d729dac99709d39fdaeecb81396b8788e9b4569b"
+hash = "97ce53e4f142f457e522d9d6a5aaf1182567dd6e2418fb0775d0f1777342e52d"
+metafile = true
+
+[[files]]
+file = "mods/dynamictreesplus.pw.toml"
+hash = "5b97d1dc55e41d84fcaf66ab29ad22ee21aebffcf4c70daaa0aab46c07bfd44a"
 metafile = true
 
 [[files]]
