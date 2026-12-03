@@ -6,7 +6,7 @@
     "repeats": false,
     "pack_intro": true,
     "text": "§2Thanks for downloading Christmas Holidays!§f
-§aShaders are enabled by default. Press §eK §ato disable them if you experience performance issues.§f
+§aShaders are off by default. Press §eK §ato turn them on if your PC can handle it.§f
 §cThis message won't appear again.§f"
   }
 ]

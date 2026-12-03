@@ -562,7 +562,7 @@ hash = "b1d4a071c1bd7d42483b0e2e2a32114d95e309b23247cbe2b4dd9a678cbbad43"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "c3bd3e984ec4bc5b0c14e8813bad265e2f08e61944b93cf967ff426f2339ffe1"
+hash = "ddc3e9f65e4a94423199ae53462082733a88618e76fae951a752da89b533043b"
 
 [[files]]
 file = "config/defaultoptions/servers.dat"
@@ -1142,7 +1142,7 @@ hash = "59a18d6fe0473a7230a6accef650db0b56fe86ab3f7b651070a4c2b5bc0893c2"
 
 [[files]]
 file = "config/messages/client_messages.json"
-hash = "a85bda544a5afd4e6da32544d484fc25fdf62f21700102e0e2c676b2e10b996c"
+hash = "2930985494edc90fb583a2f9a4f88ff00d72b54b844057adf747923200900d1f"
 
 [[files]]
 file = "config/messages/server_messages.json"
@@ -1266,7 +1266,7 @@ hash = "60cfb6703ef92711be0c774681c995819bba6ad14f67eabce02c0e2a2659f6de"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "7367a9a9a18e2c6c33c53d1b06da3f4c6fdff05f20eb0cd775abc07fe10390d7"
+hash = "90794c1cacb67ff6b85a89db94f73076e6a9ef7794808977afbc126926c4a847"
 
 [[files]]
 file = "config/overclocked_watches-client.toml"
@@ -1427,10 +1427,6 @@ hash = "2ed96010a0bfe14117e53b4c2082c2827f89a852da4ed82d1ab395b48dbfa95c"
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties"
 hash = "d1871bcc54f38f9f9ec1a949054f6eeac4aa54a8c3f3a11749f378ed537fda51"
-
-[[files]]
-file = "config/securitycraft-client.toml"
-hash = "a42ea30f59d791197a01657daadd1484938b1cbce7ff35441a679467d15e3bdb"
 
 [[files]]
 file = "config/sereneseasons/fertility.toml"
@@ -4994,11 +4990,6 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "2cb8dd9a3944a6430b49916a4fe1b6cf0bd7efd907054f8e679a02717149404f"
-metafile = true
-
-[[files]]
-file = "mods/security-craft.pw.toml"
-hash = "e0d0d32c780841642264e3cdb5b3b9fb23a21a97f55f0cd30c250638b4ab8c43"
 metafile = true
 
 [[files]]
