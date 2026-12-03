@@ -738,7 +738,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/fm_christmas_holidays.txt"
-hash = "ea4c8f1895a6b36d3c7b2f993db3469291fe36c8fc22abd77f34c553ba4090ad"
+hash = "b5dfc4f2361dade8d28e635c8d0b274035ffa910bbfb55bcb4edbd728aea51ca"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
