@@ -709,56 +709,24 @@ file = "config/fallingtree.json"
 hash = "922a0a06c316eb1f0aba285f5bc59f4421b51b6f861661f3cdab38bbd44e4927"
 
 [[files]]
-file = "config/fancymenu/assets/bg.png"
-hash = "37b1f1686183846525d856fa38a8786abe775c2454e92cd524858ea60b28c82d"
+file = "config/fancymenu/assets/sbtn.png"
+hash = "87449f03f0ac81639d32f8ed6bcd5898ca3e2c80dbb2c09e9675e1a9f725b452"
 
 [[files]]
-file = "config/fancymenu/assets/m.png"
-hash = "9d58192bf778ac544f4447a3347761a3f2f7a74023bc0f38a43f8b7fc5317f62"
+file = "config/fancymenu/assets/sbtn_h.png"
+hash = "d044512c5e0e3b363256f4c9a617c5148aa4123bbd8492f05f92586644701b29"
 
 [[files]]
-file = "config/fancymenu/assets/mh.png"
-hash = "4540565a7d42bde87b45836720f6232816d86a941ebdd7270f962b83dfe57103"
+file = "config/fancymenu/assets/sbtn_small.png"
+hash = "2c5dce331f506ca2d00d411605d6f990430c3783718eb7640be89514a5c7b974"
 
 [[files]]
-file = "config/fancymenu/assets/mod.png"
-hash = "83e1c3294e386f5899738902c31425af144399c0703835818b1aba6e1d2c315c"
+file = "config/fancymenu/assets/sbtn_small_h.png"
+hash = "e4bb92d899ee39639b43534f05f9f4ee539ca5f5bd1e96fe1488ba9ce3d4d674"
 
 [[files]]
-file = "config/fancymenu/assets/modh.png"
-hash = "21d39ac64acac7ce160f9a1781b4cb5a26953b44a210fe69b7a7381d1399bc23"
-
-[[files]]
-file = "config/fancymenu/assets/o.png"
-hash = "301fcedf7a8617d0cd17a4fea9d1b8d378fde6938ff22e6ecd582ae1979c0e5f"
-
-[[files]]
-file = "config/fancymenu/assets/oh.png"
-hash = "ef3c6a1d05369fc82e7f3b8d4b93d1316cc632389eb9dea3501e6ad6db438290"
-
-[[files]]
-file = "config/fancymenu/assets/qg.png"
-hash = "a3e6e8b9c56d18c2d404e873864901eb14c08f343ad24cc2023b6823ad759e4d"
-
-[[files]]
-file = "config/fancymenu/assets/qgh.png"
-hash = "410274a4208ba9684100446c48cb288bc2a181c4396d48b9dfb7eadaccef2be8"
-
-[[files]]
-file = "config/fancymenu/assets/rs.png"
-hash = "62bc364300fb9ed862f7437e3f47939b4f91d82b420b7a54fa86001f2382b533"
-
-[[files]]
-file = "config/fancymenu/assets/rsh.png"
-hash = "110f843c4b244ad7896e4bbaac2fb2691bf6491dc5da2bcf5eb3a90fa718ab81"
-
-[[files]]
-file = "config/fancymenu/assets/s.png"
-hash = "519e78d1dab8a55434a5af127be7258d0eb2de5676dc51c329ac15e66edf1da3"
-
-[[files]]
-file = "config/fancymenu/assets/sh.png"
-hash = "9d06c9d8905e308ba250e0afaaa294d84f320b6565f73d9c3f2d4cd8d7673c30"
+file = "config/fancymenu/assets/sexy_bg.png"
+hash = "b06bd01bd0798f88bd7d9bfe7c9ce5a63f2aaf466df4acbdbac62e0c8212359b"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -770,7 +738,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/fm_christmas_holidays.txt"
-hash = "8acd5acfd1d93d945b56093ea6dcba84e08241356d690680595a776e96b5ae75"
+hash = "ea4c8f1895a6b36d3c7b2f993db3469291fe36c8fc22abd77f34c553ba4090ad"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"

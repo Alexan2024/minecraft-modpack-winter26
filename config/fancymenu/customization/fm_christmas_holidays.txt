@@ -24,7 +24,7 @@ customization {
 }
 
 menu_background {
-  image_path = [source:local]/config/fancymenu/assets/bg.png
+  image_path = [source:local]/config/fancymenu/assets/sexy_bg.png
   slide = false
   repeat_texture = false
   parallax = false
@@ -56,15 +56,15 @@ layout_action_executable_blocks {
 
 element {
   button_element_executable_block_identifier = 470caaec-cf1e-452b-9027-f6b699d90b2a-1732184406102
-  [executable_action_instance:ebf89860-2059-43f7-bee9-8b4d9b23b63b-1732185121710][action_type:openlink] = https://bisecthosting.com/lupin
+  [executable_action_instance:ebf89860-2059-43f7-bee9-8b4d9b23b63b-1732185121710][action_type:openlink] = https://github.com/Alexan2024/minecraft-modpack-winter26#readme
   [executable_block:470caaec-cf1e-452b-9027-f6b699d90b2a-1732184406102][type:generic] = [executables:ebf89860-2059-43f7-bee9-8b4d9b23b63b-1732185121710;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/rs.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/rsh.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/sbtn.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/sbtn_h.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label =  
+  label = Как играть
   navigatable = true
   widget_active_state_requirement_container_identifier = 9f22246f-0864-4afe-9de8-43864f22f5cd-1732184406102
   [loading_requirement_container_meta:9f22246f-0864-4afe-9de8-43864f22f5cd-1732184406102] = [groups:][instances:]
@@ -123,13 +123,13 @@ element {
 vanilla_button {
   button_element_executable_block_identifier = c7306dc8-45e7-402a-b931-a1c76408a7ef-1732184041289
   [executable_block:c7306dc8-45e7-402a-b931-a1c76408a7ef-1732184041289][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/s.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/sh.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/sbtn.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/sbtn_h.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label =  
+  label = Одиночная игра
   navigatable = true
   widget_active_state_requirement_container_identifier = 94bb98eb-9718-44d7-843c-ef7dd6416e70-1732184041289
   [loading_requirement_container_meta:94bb98eb-9718-44d7-843c-ef7dd6416e70-1732184041289] = [groups:][instances:]
@@ -315,13 +315,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 79ed7700-c126-4d24-8062-6dbda386d722-1732184041289
   [executable_block:79ed7700-c126-4d24-8062-6dbda386d722-1732184041289][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/m.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/mh.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/sbtn.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/sbtn_h.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label =  
+  label = Сетевая игра
   navigatable = true
   widget_active_state_requirement_container_identifier = 02fb4f59-dbf2-4613-9725-dd90f99f5d00-1732184041289
   [loading_requirement_container_meta:02fb4f59-dbf2-4613-9725-dd90f99f5d00-1732184041289] = [groups:][instances:]
@@ -382,13 +382,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 56b4ddec-9b11-42ae-9a3e-70a79e441701-1732184041289
   [executable_block:56b4ddec-9b11-42ae-9a3e-70a79e441701-1732184041289][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/mod.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/modh.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/sbtn_small.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/sbtn_small_h.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label =  
+  label = Моды
   navigatable = true
   widget_active_state_requirement_container_identifier = a38bcfa9-9cfd-44d2-8dc1-39cd1c824d24-1732184041289
   [loading_requirement_container_meta:a38bcfa9-9cfd-44d2-8dc1-39cd1c824d24-1732184041289] = [groups:][instances:]
@@ -701,13 +701,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 63c1ea93-bb10-44f9-b6a0-46d1b42802fb-1732184041289
   [executable_block:63c1ea93-bb10-44f9-b6a0-46d1b42802fb-1732184041289][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/qg.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/qgh.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/sbtn.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/sbtn_h.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label =  
+  label = Выход
   navigatable = true
   widget_active_state_requirement_container_identifier = 8809e5f2-484e-4963-b240-3669cf6abde2-1732184041289
   [loading_requirement_container_meta:8809e5f2-484e-4963-b240-3669cf6abde2-1732184041289] = [groups:][instances:]
@@ -1083,13 +1083,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 14445c9c-32f6-45cc-9171-96885180b53e-1732184041289
   [executable_block:14445c9c-32f6-45cc-9171-96885180b53e-1732184041289][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/o.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/oh.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/sbtn_small.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/sbtn_small_h.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label =  
+  label = Настройки
   navigatable = true
   widget_active_state_requirement_container_identifier = 3bba9f65-7723-45e0-97ae-b60cf20b2c34-1732184041289
   [loading_requirement_container_meta:3bba9f65-7723-45e0-97ae-b60cf20b2c34-1732184041289] = [groups:][instances:]
